@@ -2,8 +2,6 @@
 
 **anonymous, cited, plain-language legal information for queer people in india — english + kannada, no login, no question stored.**
 
-[![ci](https://github.com/aaravpillai/queer-kanoon/actions/workflows/ci.yml/badge.svg)](https://github.com/aaravpillai/queer-kanoon/actions/workflows/ci.yml)
-
 [▶ live prototype](https://aaravpillai.github.io/queer-kanoon/) ·
 [🎮 ask game — embeddings + small llm, in your browser](https://aaravpillai.github.io/queer-kanoon/ask/) ·
 [corpus plan](corpus/README.md) · [eval](eval/README.md)
