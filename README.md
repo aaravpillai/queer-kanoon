@@ -80,3 +80,17 @@ locally: threshold 0.85-0.86 gave 36/36. held-out 22 paraphrases and corpus
 gaps: 19/22 at 0.86 with out-of-scope prototypes, misses were near-boundary
 paraphrases and divorce. threshold 0.855 chosen, safety over recall,
 false answer is worse than i don't know yet. see eval/.
+
+## corpus plan, comprehensive llm
+
+docs only, no bulk scraping yet. plan for a cited english + kannada
+first corpus, seed 10 cards, milestone 100 trusted sources, scale
+about 1 gb curated text, legal and community review before live.
+
+- [corpus/README.md](corpus/README.md), goals, tiers, taxonomy,
+  licensing, metadata, chunking, sizing, hosting, updates, risks
+- [corpus/source-list.csv](corpus/source-list.csv), first 100 trusted
+  sources, prioritised, urls, licence and review notes
+- [corpus/schema.json](corpus/schema.json), chunk metadata schema
+- [corpus/eval-plan.md](corpus/eval-plan.md), gold, unknown, danger,
+  citation and kannada eval gates

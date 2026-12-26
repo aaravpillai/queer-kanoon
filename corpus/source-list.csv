@@ -1,0 +1,101 @@
+priority,title,legal_area,source_type,url,why,licence_note,review_needed,url_status
+1,"Constitution of India, articles 14 15 16 19 21 39A",core rights,constitution,https://www.indiacode.nic.in/,equality privacy expression legal aid foundation,"govt text, attribution, check india code terms",legal,"portal verified, deep link unverified"
+1,Navtej Singh Johar v Union of India 2018,core rights,supreme court judgment,https://www.sci.gov.in/,decriminalisation holding,"judgment, cite court date case no",legal,"portal verified, deep link unverified"
+1,NALSA v Union of India 2014,identity + documents,supreme court judgment,https://www.sci.gov.in/,"self-identification recognised, now unsettled","judgment, unsettled flag",legal,"portal verified, deep link unverified"
+1,Supriyo v Union of India 2023 and review dismissal 2025,relationships,supreme court judgment,https://www.sci.gov.in/,"marriage, live-in protection, adoption limits","judgment, cite bench split",legal,"portal verified, deep link unverified"
+1,Transgender Persons Act 2019 as amended 2026,identity + documents,statute,https://www.indiacode.nic.in/,"current trans law, contested definition","govt text, attribution","legal, unsettled",portal verified
+1,Transgender Persons Rules and national portal guidance,identity + documents,rules + portal,https://transgender.dosje.gov.in/,certificate and id procedure,"govt portal, link forms",legal + community,portal in search results
+1,Bharatiya Nyaya Sanhita 2023 relevant offences,police + courts,statute,https://www.indiacode.nic.in/indiacode/bitstream/123456789/20062/1/a202345.pdf,"blackmail, hurt, confinement, no 377 equivalent",govt pdf,legal,verified pdf url
+1,Bharatiya Nagarik Suraksha Sanhita 2023 fir arrest bail,police + courts,statute,https://www.indiacode.nic.in/,fir and arrest procedure,govt text,legal,"portal verified, deep link unverified"
+1,Legal Services Authorities Act 1987 and NALSA schemes,human help directory,statute + authority,https://nalsa.gov.in/,free legal aid eligibility 15100,govt,legal,domain in search results
+1,Tele-Law programme and 14454 guidance,human help directory,ministry programme,https://www.tele-law.in/,pre-litigation advice route,govt programme,community,domain in search results
+1,Karnataka State Legal Services Authority,human help directory,state authority,https://karnataka.nalsa.gov.in/,"karnataka legal aid, dlsa list",govt,community,verified
+1,S Sushma v Commissioner of Police Madras HC 2021,health,high court judgment,https://www.mhc.tn.gov.in/,conversion therapy prohibition directions,judgment,legal,portal unverified
+1,National Medical Commission conversion therapy misconduct note,health,regulator,https://www.nmc.org.in/,doctor misconduct route,regulator circular,legal,portal unverified
+1,Special Marriage Act 1954,relationships,statute,https://www.indiacode.nic.in/,marriage law boundary after supriyo,govt text,legal,"portal verified, deep link unverified"
+1,"Hindu Marriage Act, Hindu Succession Act, Hindu Adoptions and Maintenance Act",property + money,statutes,https://www.indiacode.nic.in/,inheritance and adoption personal law,govt text,legal,"portal verified, deep link unverified"
+1,Indian Succession Act 1925 wills,property + money,statute,https://www.indiacode.nic.in/,will making and probate basics,govt text,legal,"portal verified, deep link unverified"
+1,Juvenile Justice Act 2015 adoption provisions and CARA regulations,children,statute + regulator,https://cara.wcd.gov.in/,adoption eligibility and process,"govt, cara portal",legal,cara domain in search results
+1,Surrogacy Regulation Act 2021 and ART Act 2021,children,statutes,https://www.indiacode.nic.in/,surrogacy and ivf access limits,govt text,legal,"portal verified, deep link unverified"
+1,Protection of Women from Domestic Violence Act 2005,family + safety,statute,https://www.indiacode.nic.in/,"protection orders, scope limits for queer users",govt text,legal,"portal verified, deep link unverified"
+1,DPDP Act 2023 and commencement notifications,digital + privacy,statute + gazette,https://egazette.gov.in/,"erasure rights, dates, exceptions",gazette,"legal, date-sensitive",portal unverified
+2,Puttaswamy privacy judgment 2017,core rights,supreme court judgment,https://www.sci.gov.in/,"privacy, dignity, identity",judgment,legal,"portal verified, deep link unverified"
+2,Joseph Shine and adultery decriminalisation context,relationships,supreme court judgment,https://www.sci.gov.in/,autonomy in intimate life,judgment,legal,"portal verified, deep link unverified"
+2,"Shafin Jahan, Shakti Vahini, adult choice and family threats line",family + safety,supreme court judgments,https://www.sci.gov.in/,"adult partner choice, police protection",judgments,legal,"portal verified, deep link unverified"
+2,"Karnataka HC habeas and protection orders, queer couples",family + safety,high court judgments,https://karnatakajudiciary.kar.nic.in/,state-level protection practice,"judgments, masking check",legal,portal unverified
+2,"Madras, Delhi, Kerala, Bombay HC queer protection orders set",family + safety,high court judgments,https://indiankanoon.org/,"persuasive protection practice, discovery only","discovery, verify on court site",legal,discovery portal verified
+2,Information Technology Act intermediary and privacy rules,digital + privacy,statute + rules,https://www.indiacode.nic.in/,"platform complaints, image abuse routes",govt text,legal,"portal verified, deep link unverified"
+2,National Cyber Crime Reporting Portal guidance,digital + privacy,ministry portal,https://cybercrime.gov.in/,blackmail and image abuse reporting,govt portal,community,portal unverified
+2,UIDAI aadhaar name gender update guidance,identity + documents,regulator portal,https://uidai.gov.in/,aadhaar update procedure,govt portal,community,portal unverified
+2,Passport Seva name gender change guidance,identity + documents,ministry portal,https://www.passportindia.gov.in/,passport procedure,govt portal,community,portal unverified
+2,Election Commission voter id correction guidance,identity + documents,authority portal,https://www.eci.gov.in/,voter id correction,govt portal,community,portal unverified
+2,CBSE and university record name change rules set,identity + documents,regulator circulars,https://www.cbse.gov.in/,school records deadname route,circulars,legal + community,portal unverified
+2,UGC anti-ragging and equal opportunity regulations,work + education,regulator,https://www.ugc.gov.in/,campus harassment routes,regulator,legal,portal unverified
+2,POSH Act 2013 and rules,work + education,statute,https://www.indiacode.nic.in/,"workplace harassment, scope and gaps",govt text,legal,"portal verified, deep link unverified"
+2,"Industrial employment, shops and establishments, karnataka labour rules",work + education,state rules,https://labour.karnataka.gov.in/,"firing, wages, state procedure",state govt,legal,portal unverified
+2,Karnataka rent and tenancy law guidance,property + money,state statute,https://www.indiacode.nic.in/,"housing refusal, eviction basics",govt text,legal,"portal verified, deep link unverified"
+2,RBI nominee and bank account guidance,property + money,regulator,https://www.rbi.org.in/,nominee collection vs ownership,regulator circulars,legal,portal unverified
+2,IRDAI life insurance nominee guidance,property + money,regulator,https://irdai.gov.in/,insurance nominee exception,regulator,legal,portal unverified
+2,SEBI mutual fund nomination guidance,property + money,regulator,https://www.sebi.gov.in/,investment nomination,regulator,legal,portal unverified
+2,EPFO and pension nominee guidance,property + money,authority portal,https://www.epfindia.gov.in/,pf nominee for partner and chosen family,govt portal,community,portal unverified
+2,HIV and AIDS Prevention and Control Act 2017,health,statute,https://www.indiacode.nic.in/,hiv discrimination and confidentiality,govt text,legal,"portal verified, deep link unverified"
+2,Mental Healthcare Act 2017,health,statute,https://www.indiacode.nic.in/,"mental health rights, advance directive",govt text,legal,"portal verified, deep link unverified"
+2,"Clinical Establishments and patient rights charter, health ministry",health,ministry guidance,https://mohfw.gov.in/,hospital complaint routes,ministry,legal + community,portal unverified
+2,Tele-MANAS 14416 official guidance,health,ministry programme,https://telemanas.mohfw.gov.in/,crisis mental health signpost,govt programme,community,portal unverified
+2,Ayushman Bharat and karnataka health schemes eligibility,schemes + welfare,scheme guidelines,https://pmjay.gov.in/,health coverage access,scheme guidelines,community,portal unverified
+2,"SMILE scheme and transgender welfare, social justice ministry",schemes + welfare,scheme guidelines,https://socialjustice.gov.in/,trans welfare schemes,ministry,community,portal unverified
+2,Karnataka transgender policy and welfare board orders,schemes + welfare,state policy,https://www.karnataka.gov.in/,state schemes and board,state govt,legal + community,portal unverified
+2,National Portal for Transgender Persons scheme pages,schemes + welfare,ministry portal,https://transgender.dosje.gov.in/,"certificates, schemes, grievance",govt portal,community,portal in search results
+2,Maintenance and Welfare of Parents and Senior Citizens Act,family + safety,statute,https://www.indiacode.nic.in/,family maintenance disputes,govt text,legal,"portal verified, deep link unverified"
+2,Guardians and Wards Act and custody basics,children,statute,https://www.indiacode.nic.in/,custody and guardianship,govt text,legal,"portal verified, deep link unverified"
+2,"Muslim, Christian, Parsi, Goa civil code succession sets",property + money,statutes,https://www.indiacode.nic.in/,inheritance across religions,govt text,legal,"portal verified, deep link unverified"
+3,Right to Information Act for records and delays,police + courts,statute,https://www.indiacode.nic.in/,getting records from authorities,govt text,legal,"portal verified, deep link unverified"
+3,Consumer Protection Act for services denial,work + education,statute,https://www.indiacode.nic.in/,service refusal complaints,govt text,legal,"portal verified, deep link unverified"
+3,"Equal opportunity policies, model employer policies with permission",work + education,community explainer,https://indiankanoon.org/,"workplace policy examples, discovery only",permission required,legal + community,"discovery only, unverified"
+3,Karnataka state human rights commission complaint guidance,core rights,state commission,https://kshrc.karnataka.gov.in/,rights complaint route,state body,community,portal unverified
+3,National Human Rights Commission complaint guidance,core rights,commission,https://nhrc.nic.in/,"rights complaint route, 14433 check",commission,community,portal unverified
+3,"National Commission for Women complaint guidance, scope limits",family + safety,commission,https://ncw.nic.in/,where ncw helps and where it does not,commission,legal + community,portal unverified
+3,One Stop Centre and women helpline 181 state guidance,family + safety,scheme guidance,https://wcd.gov.in/,"crisis support, scope check",ministry,community,ministry verified in search
+3,Child helpline and POCSO basics for young queer people,children,statute + programme,https://wcd.gov.in/,"minor safety, careful framing",ministry + statute,"legal, safeguarding",ministry verified in search
+3,Juvenile Justice rules and foster care guidance,children,rules + guidance,https://cara.wcd.gov.in/,foster and adoption adjacent routes,govt,legal,cara domain in search results
+3,"Birth registration and name change gazette procedure, karnataka",identity + documents,state procedure,https://www.karnataka.gov.in/,name change procedure,state govt,community,portal unverified
+3,"Driving licence, pan, bank kyc name gender update set",identity + documents,authority guidance,https://parivahan.gov.in/,everyday documents,govt portals,community,portal unverified
+3,"Insurance denial and grievance, health insurance ombudsman",health,regulator guidance,https://irdai.gov.in/,denial complaint route,regulator,legal,portal unverified
+3,"Gender-affirming care standards explainer, community reviewed",health,community explainer,https://indiankanoon.org/,"care access, no medical advice",permission required,legal + medical + community,"discovery only, unverified"
+3,"Blood donation eligibility rules, NACO guidance",health,regulator guidance,https://naco.gov.in/,donation discrimination questions,govt guidance,legal,portal unverified
+3,"Prison and custody rights, legal aid in custody",police + courts,authority guidance,https://nalsa.gov.in/,custody legal aid,govt,legal,domain in search results
+3,"Bail and remand plain procedure, BNSS extracts",police + courts,statute extracts,https://www.indiacode.nic.in/,arrest next steps,govt text,legal,"portal verified, deep link unverified"
+3,"Lok Adalat and mediation guidance, NALSA",police + courts,authority guidance,https://nalsa.gov.in/,settlement routes,govt,community,domain in search results
+3,"Court fees and legal aid eligibility, karnataka",police + courts,state guidance,https://karnataka.nalsa.gov.in/,cost barriers,state authority,community,verified portal
+3,"Affirming lawyer directory, karnataka, consented entries",human help directory,directory,https://karnataka.nalsa.gov.in/,"human help, consent and re-verify",consent per entry,community,"directory to build, unverified"
+3,"Community organisation directory, consented entries",human help directory,directory,https://socialjustice.gov.in/,"support organisations, consent",consent per entry,community,"directory to build, unverified"
+3,"Complaint letter templates, hospital police landlord employer",templates,own templates,https://nalsa.gov.in/,action templates with warnings,"own work, lawyer review",legal,"to draft, unverified"
+3,Will and nominee checklist template,templates,own templates,https://www.indiacode.nic.in/,chosen family paperwork,"own work, lawyer review",legal,"to draft, unverified"
+3,Live-in partnership paperwork explainer,relationships,own explainer,https://www.sci.gov.in/,"wills nominees hospital, gaps",own work from primary sources,legal,"to draft, unverified"
+3,Divorce and maintenance for trans and queer spouses explainer,relationships,own explainer,https://www.indiacode.nic.in/,existing marriage dissolution,own work from primary sources,legal,"to draft, unverified"
+3,"Adoption gap explainer after Supriyo, single and joint",children,own explainer,https://cara.wcd.gov.in/,"adoption honestly, gaps named",own work from primary sources,legal,"to draft, unverified"
+3,Blackmail and outing safety explainer,digital + privacy,own explainer,https://cybercrime.gov.in/,"evidence, reporting, safety",own work from primary sources,legal + community,"to draft, unverified"
+3,Deadname removal platform-by-platform guide,digital + privacy,own explainer,https://www.meity.gov.in/,"platform routes, dpdp dates","own work, platform terms",legal + community,"to draft, unverified"
+3,Workplace coming-out risk and evidence guide,work + education,own explainer,https://labour.gov.in/,"safety first, evidence keeping",own work,legal + community,"to draft, unverified"
+3,Housing refusal evidence and negotiation guide,property + money,own explainer,https://www.karnataka.gov.in/,"landlord refusal, honest gap",own work,legal + community,"to draft, unverified"
+4,Law Commission reports on family and succession reform,relationships,law commission,https://lawcommissionofindia.nic.in/,"reform context, not law",official reports,legal,portal unverified
+4,"Parliamentary debates and committee reports, trans amendment",identity + documents,parliament,https://sansad.in/,"legislative history, unsettled",official record,legal,portal unverified
+4,"Supreme Court Observer tracked cases, trans amendment challenge",identity + documents,case tracker,https://www.scobserver.in/,"unsettled law tracking, verify in court","attribution, verify primary",legal,portal unverified
+4,PIB scheme announcements set,schemes + welfare,press releases,https://pib.gov.in/,"scheme change flags, trace to guideline",govt releases,community,portal unverified
+4,"eCourts judgments portal, official orders",police + courts,court portal,https://judgments.ecourts.gov.in/,official judgment text,court portal,legal,domain in search results
+4,eSCR supreme court reports search,core rights,court portal,https://www.sci.gov.in/,official reportable judgments,court portal,legal,"portal verified, deep link unverified"
+4,Indian Kanoon api terms and attribution page,core rights,database terms,https://indiankanoon.org/premium/,"discovery terms, no bulk scrape",terms apply,legal,verified url from search
+4,"Karnataka gazette notifications, welfare and documents",schemes + welfare,state gazette,https://www.karnataka.gov.in/,state notifications,state gazette,legal,portal unverified
+4,"Tamil Nadu, Kerala, Maharashtra, Delhi trans welfare sets",schemes + welfare,state policies,https://socialjustice.gov.in/,state expansion after karnataka,state govt,legal + community,to verify per state
+4,"University and school inclusion policies, consented set",work + education,institution policies,https://www.ugc.gov.in/,campus routes,permission per institution,community,"to collect, unverified"
+4,"Hospital patient rights and complaint officers directory, bengaluru",health,directory,https://mohfw.gov.in/,"complaint routes, re-verify",consent and re-verify,community,"directory to build, unverified"
+4,"Needs assessment anonymised themes, qinara",core rights,community research,https://www.qinara.org/,"priorities from community, aggregated only","own research, consent basis",community + ethics,"own site, unverified path"
+4,"Kannada legal glossary, community reviewed",core rights,own glossary,https://karnataka.nalsa.gov.in/,plain kannada legal terms,own work,community,"to draft, unverified"
+4,"Eval gold question set, en kn unknown danger",core rights,own eval,https://aaravpillai.github.io/queer-kanoon/ask/,quality gate before live,own work,legal + community,live prototype verified
+4,Corpus changelog and version archive,core rights,own docs,https://github.com/aaravpillai/queer-kanoon,"trust, dated changes",own work,community,repo known
+4,Emergency response 112 official guidance,family + safety,ministry guidance,https://112.gov.in/,danger signpost source,govt,community,portal unverified
+4,"Women and child helplines state list, scope checked",family + safety,directory,https://wcd.gov.in/,crisis signposts,govt,community,ministry verified in search
+4,Disability rights act and queer disabled access,core rights,statute,https://www.indiacode.nic.in/,intersectional access,govt text,legal + community,"portal verified, deep link unverified"
+4,Caste atrocities act and queer caste intersection explainer,core rights,statute + explainer,https://www.indiacode.nic.in/,"caste and queerness, careful",govt text plus own explainer,legal + community,"portal verified, deep link unverified"
+4,"Sex work, trafficking law and police harassment explainer",police + courts,statute + explainer,https://www.indiacode.nic.in/,"high-risk area, specialist review",govt text plus own explainer,legal specialist,"portal verified, deep link unverified"
+4,"Migration, asylum and moving abroad signpost explainer",core rights,own explainer,https://www.mea.gov.in/,"out of scope honestly, signpost",own work,legal,"to draft, unverified"
