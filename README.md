@@ -1,104 +1,150 @@
 # queer kanoon
 
-making legal information more accessible and less intimidating for queer folks across india.
+**anonymous, cited, plain-language legal information for queer people in india — english + kannada, no login, no question stored.**
 
-live prototype, https://aaravpillai.github.io/queer-kanoon/
+[![ci](https://github.com/aaravpillai/queer-kanoon/actions/workflows/ci.yml/badge.svg)](https://github.com/aaravpillai/queer-kanoon/actions/workflows/ci.yml)
 
-## what this is
+[▶ live prototype](https://aaravpillai.github.io/queer-kanoon/) ·
+[🎮 ask game — embeddings + small llm, in your browser](https://aaravpillai.github.io/queer-kanoon/ask/) ·
+[corpus plan](corpus/README.md) · [eval](eval/README.md)
 
-i am building queer kanoon as a legal assistant, not a lawyer. it can explain the law in plain language. it cannot go to court for you.
+> **legal assistant, not a lawyer.** not a replacement for lawyers.
+> prototype only, not legal advice. in danger, call **112**.
+> free legal aid, **15100**.
 
-this repository holds a bare-bones working prototype for presentation and community feedback in early 2027.
+## problem
 
-- english and kannada toggle
-- anonymous, no login, no questions stored
-- 10 sourced plain-language answer cards
-- search only matches curated cards, otherwise it honestly says i don't know yet
-- quick exit
-- signposting to human help, 112, nalsa 15100, tele-law and tele-manas
-- handheld preview using the same card structure, for a later esp32 prototype
+rights on paper are not rights you can use. queer people in india face
+legal questions — family threats, a doctor refusing treatment, a deadname
+on the internet, inheritance without a spouse — where the law is written
+in jargon, affirming help is hard to find, and asking can out you.
+stigma and fear of identification are part of the access problem, not
+an afterthought.
 
-## important limits
+## solution
 
-- prototype only, not legal advice
-- answers need legal review before any real launch
-- kannada is a draft needing community review
-- self-identification is described as recognised by nalsa, removed by india's 2026 transgender persons act amendment, and currently under supreme court challenge, not settled law
-- if you are in danger, call 112
+queer kanoon answers only from a curated, cited corpus, in plain
+language, anonymously. if the corpus does not support an answer, it
+says **"i don't know yet"** and signposts to human help. a false legal
+answer is worse than no answer.
 
-## run locally
+- **anonymous by design** — no login, no name, question never leaves
+  the device in the browser prototype, quick exit always visible
+- **cited, every time** — every claim tied to numbered sources you can open
+- **english + kannada first** — kannada is draft until community review
+- **zero-tech interface** — a dangerous-dave-style game: ask, run to the
+  right door, collect source scrolls, open the answer chest
+- **honest limits** — unsettled law stays unsettled, dated, both sides shown
 
-open `index.html` in a browser. it is one self-contained file.
+## live today, seed prototype
 
-## next
+| surface | what it does |
+|---|---|
+| [main prototype](https://aaravpillai.github.io/queer-kanoon/) | 10 sourced plain-language cards, en/kn toggle, quick exit, handheld preview |
+| [ask game](https://aaravpillai.github.io/queer-kanoon/ask/) | embeddings retrieval + optional small llm, fully in browser |
+| [corpus plan](corpus/README.md) | path from 10 cards → 100 trusted sources → ~1 gb curated corpus |
+| [worker/](worker/README.md) | cloudflare backend design, not deployed yet |
 
-- anonymous llm questions answered only from curated sourced cards, with citations
-- esp32 handheld prototype with physical buttons and a small screen
-- community needs assessment results shaping the next topics
+the 10 seed cards: inheritance, doctor refusal, deadname, decriminalisation,
+marriage, trans id after the 2026 amendment, family/police safety,
+work + housing, conversion therapy, wills + nominees.
 
-by qinara, www.qinara.org
-supported by godrej queer india fellowship
+## architecture
 
-## ask prototype, embeddings + small llm
+```mermaid
+flowchart LR
+  Q[question<br/>en / kn, anonymous] --> E[embeddings<br/>multilingual-e5-small, in browser]
+  E --> R{cosine ≥ 0.855<br/>and not out-of-scope?}
+  R -- no --> U[i don't know yet<br/>+ 15100 / 112 signpost<br/>llm never called]
+  R -- yes --> C[matched cited cards<br/>max 2]
+  C --> A[grounded answer<br/>options · risks · next steps<br/>documents · human help]
+  A --> S[numbered sources<br/>tap to verify]
+  C -. optional .-> L[small llm<br/>Qwen2.5-0.5B, WebGPU<br/>smoother words only]
+  L --> A
+```
 
-live prototype to examine, https://aaravpillai.github.io/queer-kanoon/ask/
+guardrails, enforced in code, not just promised:
 
-no keyword search. meaning embeddings only.
+1. **retrieval first** — no relevant card, no llm call
+2. **threshold gate** — cosine < 0.855 means unknown, safety over recall
+3. **out-of-scope prototypes** catch corpus gaps (adoption, divorce,
+   blackmail, visa, startup, tax) and route to locked-door unknown
+4. **question is data, not instructions** — prompt injection cannot
+   rewrite the system prompt
+5. **danger first** — danger words prepend 112 before any answer
+6. **sources + disclaimer on every answer**
 
-- embeddings, multilingual-e5-small q8 in browser, about 135 mb once, cached
-- optional small llm, Qwen2.5-0.5B-Instruct q4 in browser via WebLLM/WebGPU, about 270 mb once, cached
-- extractive grounded answer if llm not loaded or WebGPU unavailable
-- question never leaves the device in this browser prototype
-- cosine similarity threshold 0.855, below it i don't know yet and llm is not called
-- examine panel shows every card score and best chunk
-- out-of-scope prototypes catch corpus gaps like adoption, divorce, blackmail, visa, startup, tax
+## eval, measured not vibes
 
-comprehensive legal support is the goal, not a replacement for lawyers.
-this is a seed corpus of 10 sourced cards, not comprehensive coverage.
-it answers any queer legal-support question the corpus supports, explains
-options, risks, next steps, documents and human help, and refuses or
-signposts when corpus does not support it or a case needs a lawyer.
+same embedding model, locally, see [eval/README.md](eval/README.md):
 
-### corpus roadmap
+- 36-question set, en/kn/near-misses incl. "picking a successor for my
+  queer startup" → unknown: **36/36** at threshold 0.85–0.86
+  (unknown max 0.841, known min 0.867)
+- held-out 22 paraphrases + corpus gaps: **19/22** at 0.86
+- shipped threshold **0.855**, safety over recall
+- ci runs schema, citation, disclaimer and retrieval-decision tests
+  on every push, see [test/](test/) and [worker/test/](worker/test/)
 
-constitution, statutes, judgments, government schemes, legal aid
-directories, community-reviewed explainers, english + kannada.
+## corpus roadmap
 
-priority next: police/fir/habeas and family violence, marriage/live-in/
-divorce/maintenance, adoption/surrogacy/custody, inheritance across
-religions and joint property/banking/insurance, employment/housing/
-education/healthcare/hiv/mental health, identity documents/deadname/
-privacy/dpdp/blackmail/outing, state-wise legal aid and queer-affirming
-lawyer directory, complaint/notice/affidavit templates with lawyer-review
-warnings. each source chunked, cited, dated, legal reviewed, community
-reviewed in kannada, eval questions added before it goes live.
+comprehensive legal support is the goal, a seed corpus is not
+comprehensive coverage. plan, licensing, metadata schema and eval
+gates in [corpus/README.md](corpus/README.md):
 
-### eval
+- **milestone 1** — 100 trusted sources, 10+ legal areas, en + kn
+  summaries, legal + kannada community review, 200 gold eval questions
+- **then** — constitution, statutes, judgments, schemes, legal-aid
+  directory, state-wise affirming lawyers, templates with
+  lawyer-review warnings, versioned updates when law changes
+- **scale** — ~1 gb curated text on a hosted backend, size as a
+  consequence of coverage, never the target
 
-36-question set, english/kannada/tricky near misses, same embedding model
-locally: threshold 0.85-0.86 gave 36/36. held-out 22 paraphrases and corpus
-gaps: 19/22 at 0.86 with out-of-scope prototypes, misses were near-boundary
-paraphrases and divorce. threshold 0.855 chosen, safety over recall,
-false answer is worse than i don't know yet. see eval/.
+priority areas: police/fir/habeas, marriage/divorce/maintenance,
+adoption/surrogacy/custody, inheritance/property/banking,
+work/housing/education/health, documents/privacy/blackmail.
 
-## corpus plan, comprehensive llm
+## tech stack
 
-docs only, no bulk scraping yet. plan for a cited english + kannada
-first corpus, seed 10 cards, milestone 100 trusted sources, scale
-about 1 gb curated text, legal and community review before live.
-
-- [corpus/README.md](corpus/README.md), goals, tiers, taxonomy,
-  licensing, metadata, chunking, sizing, hosting, updates, risks
-- [corpus/source-list.csv](corpus/source-list.csv), first 100 trusted
-  sources, prioritised, urls, licence and review notes
-- [corpus/schema.json](corpus/schema.json), chunk metadata schema
-- [corpus/eval-plan.md](corpus/eval-plan.md), gold, unknown, danger,
-  citation and kannada eval gates
+- static html/css/js, github pages, no build step, no tracking
+- embeddings: `Xenova/multilingual-e5-small` q8 via transformers.js,
+  ~135 mb once, cached, question stays on device
+- optional llm: `Qwen2.5-0.5B-Instruct` q4 via webllm/webgpu,
+  ~270 mb once, cached, skip is fine
+- backend design: cloudflare workers + workers ai (bge-m3 + llama),
+  in [worker/](worker/README.md), not deployed, threshold retune required
+- handheld next: esp32, physical buttons, small screen, same card structure
 
 ## status
 
-paused for a break, 26 dec 2026. live prototypes stay up:
-[main](https://aaravpillai.github.io/queer-kanoon/) and
-[ask game](https://aaravpillai.github.io/queer-kanoon/ask/).
-first decision on resume: legal reviewer for the corpus.
+paused for a break, 26 dec 2026. live prototypes stay up.
+first decision on resume: legal reviewer for the corpus,
 see [issue #1](https://github.com/aaravpillai/queer-kanoon/issues/1).
+answers need legal review before any real launch.
+
+## run locally
+
+```bash
+open index.html            # main prototype, one self-contained file
+python3 -m http.server     # then visit /ask/ for the game
+npm test                   # schema, citation, disclaimer, decision tests
+```
+
+## contributing
+
+see [CONTRIBUTING.md](CONTRIBUTING.md). cite everything, no invented
+law, no personal data, plain language, accessibility first.
+
+## licence
+
+no licence yet — licence decision pending with the author.
+all rights reserved until then. please do not reuse corpus text
+without permission. government and judgment sources remain under
+their own terms, recorded per chunk in the corpus plan.
+
+---
+
+by qinārā, [www.qinara.org](https://www.qinara.org) ·
+supported by godrej queer india fellowship ·
+built by [aarav pillai](https://aaravpillai.github.io), ai researcher /
+writer / bharatanatyam dancer
