@@ -1,0 +1,15 @@
+{
+  "name": "queer-kanoon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "anonymous cited plain-language legal information for queer people in india, english + kannada",
+  "homepage": "https://aaravpillai.github.io/queer-kanoon/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaravpillai/queer-kanoon"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js worker/test/*.test.js"
+  }
+}
