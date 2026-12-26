@@ -1,0 +1,986 @@
+{
+  "_note": "extracted verbatim from index.html on 2026-12-26. demo content, legal review needed before real launch. kannada is draft needing community review.",
+  "ignored_words": [
+    "the",
+    "a",
+    "an",
+    "and",
+    "or",
+    "of",
+    "to",
+    "for",
+    "my",
+    "i",
+    "me",
+    "is",
+    "are",
+    "can",
+    "do",
+    "does",
+    "what",
+    "how",
+    "who",
+    "when",
+    "where",
+    "why",
+    "if",
+    "in",
+    "on",
+    "at",
+    "being",
+    "be",
+    "am",
+    "was",
+    "were",
+    "would",
+    "should",
+    "could",
+    "please",
+    "help",
+    "queer",
+    "lgbt",
+    "lgbtq",
+    "gay",
+    "lesbian",
+    "bisexual",
+    "india",
+    "indian",
+    "startup",
+    "startups",
+    "company",
+    "business",
+    "picking",
+    "pick",
+    "choose",
+    "choosing",
+    "chosen",
+    "person",
+    "people",
+    "folks",
+    "rights",
+    "law",
+    "legal"
+  ],
+  "cards": [
+    {
+      "id": "inheritance",
+      "category": "family + property",
+      "keywords": [
+        "inherit",
+        "inheritance",
+        "property",
+        "spouse",
+        "children",
+        "partner",
+        "parents",
+        "die",
+        "death",
+        "will",
+        "heir",
+        "assets",
+        "who",
+        "gets"
+      ],
+      "search_profile": {
+        "phrases": [
+          "who inherits",
+          "no spouse",
+          "without a will",
+          "after death",
+          "when i die",
+          "father died",
+          "mother died",
+          "parent died",
+          "succession law",
+          "hindu succession"
+        ],
+        "strong": [
+          "inheritance",
+          "inherit",
+          "inherits",
+          "inherited",
+          "heir",
+          "heirs",
+          "ಆಸ್ತಿ"
+        ],
+        "weak": [
+          "spouse",
+          "children",
+          "property",
+          "parents",
+          "father",
+          "mother",
+          "family",
+          "death",
+          "died",
+          "die",
+          "dead",
+          "assets",
+          "successor",
+          "succession",
+          "ಸಂಗಾತಿ"
+        ]
+      },
+      "en": {
+        "title": "who inherits if i have no spouse or children?",
+        "short": "without a will, the law of your religion or community decides — and an unmarried partner is usually not on that list. a will is how you choose.",
+        "points": [
+          "there is no single inheritance law for everyone in india. which law applies depends on religion and personal law, so this card gives one example, not a universal answer.",
+          "example, hindu succession act (covers hindus, buddhists, jains and sikhs): if a man dies without a will and has no widow or children, his mother inherits first. if she is not alive, his father, then siblings, in a fixed order.",
+          "for a woman under the same act, the order is different: children and husband first, then her husband's heirs, then her own parents.",
+          "a same-sex or unmarried partner does not automatically inherit, because the law does not recognise the relationship as a marriage.",
+          "a valid will can leave your property to a partner, friend or chosen family instead of the default list."
+        ],
+        "steps": [
+          "list what you own and who you want it to go to.",
+          "make a will with a lawyer's help, sign it with two witnesses, and tell a trusted person where it is kept.",
+          "check nominees on bank accounts and insurance too — see the wills + nominees card."
+        ],
+        "watch": "inheritance rules differ by religion, state and the kind of property. get advice for your situation before relying on this card."
+      },
+      "kn": {
+        "title": "ಪತಿ/ಪತ್ನಿ ಅಥವಾ ಮಕ್ಕಳು ಇಲ್ಲದಿದ್ದರೆ ಆಸ್ತಿ ಯಾರಿಗೆ?",
+        "short": "ಉಯಿಲು (will) ಇಲ್ಲದಿದ್ದರೆ, ನಿಮ್ಮ ಧರ್ಮ ಅಥವಾ ಸಮುದಾಯದ ಕಾನೂನು ನಿರ್ಧರಿಸುತ್ತದೆ. ಮದುವೆಯಾಗದ ಸಂಗಾತಿ ಸಾಮಾನ್ಯವಾಗಿ ಆ ಪಟ್ಟಿಯಲ್ಲಿ ಇರುವುದಿಲ್ಲ. ನೀವೇ ಆಯ್ಕೆ ಮಾಡಲು ಉಯಿಲು ಬೇಕು.",
+        "points": [
+          "ಭಾರತದಲ್ಲಿ ಎಲ್ಲರಿಗೂ ಒಂದೇ ಆಸ್ತಿ ಕಾನೂನು ಇಲ್ಲ. ಧರ್ಮ ಮತ್ತು ವೈಯಕ್ತಿಕ ಕಾನೂನಿನ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ.",
+          "ಉದಾಹರಣೆ, ಹಿಂದೂ ಉತ್ತರಾಧಿಕಾರ ಕಾಯ್ದೆ: ಉಯಿಲಿಲ್ಲದೆ, ಪತ್ನಿ ಮತ್ತು ಮಕ್ಕಳಿಲ್ಲದೆ ಪುರುಷ ಮರಣ ಹೊಂದಿದರೆ, ಮೊದಲು ತಾಯಿಗೆ ಆಸ್ತಿ ಸಿಗುತ್ತದೆ. ನಂತರ ತಂದೆ, ನಂತರ ಒಡಹುಟ್ಟಿದವರು.",
+          "ಮಹಿಳೆಯರಿಗೆ ಕ್ರಮ ಬೇರೆ: ಮೊದಲು ಮಕ್ಕಳು ಮತ್ತು ಪತಿ, ನಂತರ ಪತಿಯ ವಾರಸುದಾರರು, ನಂತರ ಸ್ವಂತ ಪೋಷಕರು.",
+          "ಸಲಿಂಗ ಅಥವಾ ಮದುವೆಯಾಗದ ಸಂಗಾತಿಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಸ್ತಿ ಸಿಗುವುದಿಲ್ಲ.",
+          "ಮಾನ್ಯ ಉಯಿಲಿನ ಮೂಲಕ ಸಂಗಾತಿ, ಸ್ನೇಹಿತ ಅಥವಾ ಆಯ್ಕೆಮಾಡಿದ ಕುಟುಂಬಕ್ಕೆ ಆಸ್ತಿ ಬಿಡಬಹುದು."
+        ],
+        "steps": [
+          "ನಿಮ್ಮ ಆಸ್ತಿ ಮತ್ತು ಯಾರಿಗೆ ಹೋಗಬೇಕು ಎಂಬ ಪಟ್ಟಿ ಮಾಡಿ.",
+          "ವಕೀಲರ ಸಹಾಯದಿಂದ ಉಯಿಲು ಮಾಡಿ, ಇಬ್ಬರು ಸಾಕ್ಷಿಗಳೊಂದಿಗೆ ಸಹಿ ಮಾಡಿ.",
+          "ಬ್ಯಾಂಕ್ ಮತ್ತು ವಿಮೆ ನಾಮಿನಿಗಳನ್ನೂ ಪರಿಶೀಲಿಸಿ."
+        ],
+        "watch": "ನಿಯಮಗಳು ಧರ್ಮ, ರಾಜ್ಯ ಮತ್ತು ಆಸ್ತಿಯ ಪ್ರಕಾರದ ಮೇಲೆ ಬದಲಾಗುತ್ತವೆ. ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಗೆ ಸಲಹೆ ಪಡೆಯಿರಿ."
+      },
+      "sources": [
+        {
+          "id": "hinduSuccession",
+          "label": "hindu succession act — who inherits without a will",
+          "url": "https://aakhripal.com/blog/hindu-succession-act-who-inherits"
+        },
+        {
+          "id": "willNominee",
+          "label": "will vs nomination in india — does the nominee inherit?",
+          "url": "https://finplann.com/blog/estate-planning-will-vs-nomination-india/"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "category": "health",
+      "keywords": [
+        "doctor",
+        "hospital",
+        "treatment",
+        "refuse",
+        "denied",
+        "healthcare",
+        "medical",
+        "clinic",
+        "queer",
+        "trans",
+        "discrimination"
+      ],
+      "search_profile": {
+        "phrases": [
+          "doctor refused",
+          "refused treatment",
+          "denied treatment",
+          "hospital refused",
+          "refuse to treat",
+          "refused to treat"
+        ],
+        "strong": [
+          "doctor",
+          "hospital",
+          "healthcare",
+          "ವೈದ್ಯರು",
+          "ಆಸ್ಪತ್ರೆ"
+        ],
+        "weak": [
+          "treatment",
+          "refused",
+          "refuse",
+          "denied",
+          "clinic",
+          "medical",
+          "ಚಿಕಿತ್ಸೆ"
+        ]
+      },
+      "en": {
+        "title": "can a doctor refuse to treat me because i am queer?",
+        "short": "for trans people, the law says no, in so many words. for lesbian, gay and bisexual people there is no equally clear law — that gap is real, and this card does not hide it.",
+        "points": [
+          "section 3 of the transgender persons act, 2019 bans denial or unfair treatment in healthcare services for transgender persons.",
+          "but the 2026 amendment narrowed who legally counts as transgender, and that change is being challenged in the supreme court. who the protection covers right now is contested — see the trans id card.",
+          "there is no national law that specifically bans a private doctor from discriminating based on sexual orientation. constitutional equality rights mainly bind the government.",
+          "in an emergency, go to the nearest hospital first and argue later. your safety comes before paperwork."
+        ],
+        "steps": [
+          "note the date, time, hospital, doctor's name and exactly what was said.",
+          "complain in writing to the hospital's complaint officer — establishments are meant to designate one under the trans act.",
+          "you can also complain to your state medical council about a registered doctor, and ask legal aid (15100) about other routes."
+        ],
+        "watch": "a doctor may refuse for genuine medical reasons, or because a service is not available. refusal because of who you are is different — write down which one happened."
+      },
+      "kn": {
+        "title": "ನಾನು ಕ್ವೀರ್ ಎಂಬ ಕಾರಣಕ್ಕೆ ವೈದ್ಯರು ಚಿಕಿತ್ಸೆ ನಿರಾಕರಿಸಬಹುದೇ?",
+        "short": "ಟ್ರಾನ್ಸ್ ಜನರಿಗೆ ಕಾನೂನು ಸ್ಪಷ್ಟವಾಗಿ 'ಇಲ್ಲ' ಎನ್ನುತ್ತದೆ. ಸಲಿಂಗಕಾಮಿ ಮತ್ತು ದ್ವಿಲಿಂಗಿ ಜನರಿಗೆ ಅಷ್ಟೇ ಸ್ಪಷ್ಟ ಕಾನೂನು ಇಲ್ಲ — ಆ ಕೊರತೆ ನಿಜ.",
+        "points": [
+          "ಟ್ರಾನ್ಸ್‌ಜೆಂಡರ್ ವ್ಯಕ್ತಿಗಳ ಕಾಯ್ದೆ, 2019ರ ಸೆಕ್ಷನ್ 3 ಆರೋಗ್ಯ ಸೇವೆಯಲ್ಲಿ ನಿರಾಕರಣೆ ಅಥವಾ ಅನ್ಯಾಯವನ್ನು ನಿಷೇಧಿಸುತ್ತದೆ.",
+          "ಆದರೆ 2026ರ ತಿದ್ದುಪಡಿ 'ಟ್ರಾನ್ಸ್‌ಜೆಂಡರ್' ಎಂಬ ವ್ಯಾಖ್ಯಾನವನ್ನು ಕಿರಿದಾಗಿಸಿದೆ, ಮತ್ತು ಅದು ಸುಪ್ರೀಂ ಕೋರ್ಟ್‌ನಲ್ಲಿ ಪ್ರಶ್ನಿಸಲ್ಪಟ್ಟಿದೆ.",
+          "ಲೈಂಗಿಕ ದೃಷ್ಟಿಕೋನದ ಆಧಾರದ ಮೇಲೆ ಖಾಸಗಿ ವೈದ್ಯರ ತಾರತಮ್ಯವನ್ನು ನಿಷೇಧಿಸುವ ರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಇಲ್ಲ.",
+          "ತುರ್ತು ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಮೊದಲು ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಗೆ ಹೋಗಿ."
+        ],
+        "steps": [
+          "ದಿನಾಂಕ, ಸಮಯ, ಆಸ್ಪತ್ರೆ, ವೈದ್ಯರ ಹೆಸರು ಮತ್ತು ಏನು ಹೇಳಿದರು ಎಂದು ಬರೆದಿಡಿ.",
+          "ಆಸ್ಪತ್ರೆಯ ದೂರು ಅಧಿಕಾರಿಗೆ ಲಿಖಿತ ದೂರು ಕೊಡಿ.",
+          "ರಾಜ್ಯ ವೈದ್ಯಕೀಯ ಪರಿಷತ್ತಿಗೂ ದೂರು ಕೊಡಬಹುದು. ಕಾನೂನು ನೆರವಿಗೆ 15100 ಕರೆ ಮಾಡಿ."
+        ],
+        "watch": "ವೈದ್ಯಕೀಯ ಕಾರಣಗಳಿಗಾಗಿ ನಿರಾಕರಣೆ ಬೇರೆ, ನೀವು ಯಾರು ಎಂಬ ಕಾರಣಕ್ಕೆ ನಿರಾಕರಣೆ ಬೇರೆ. ಯಾವುದು ನಡೆಯಿತು ಎಂದು ಬರೆದಿಡಿ."
+      },
+      "sources": [
+        {
+          "id": "transAct",
+          "label": "transgender persons (protection of rights) act, 2019 — full text (indian kanoon)",
+          "url": "https://indiankanoon.org/doc/112312707/"
+        },
+        {
+          "id": "workHousing",
+          "label": "lgbtq+ rights at work, housing and healthcare in india (updated 22 nov 2026)",
+          "url": "https://lexfolio.in/lgbtq-rights-work-housing-healthcare-india/"
+        },
+        {
+          "id": "scObserver",
+          "label": "supreme court observer — challenge to the transgender persons amendment act, 2026",
+          "url": "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+        }
+      ]
+    },
+    {
+      "id": "deadname",
+      "category": "identity + internet",
+      "keywords": [
+        "deadname",
+        "name",
+        "erase",
+        "remove",
+        "internet",
+        "online",
+        "google",
+        "search",
+        "old",
+        "name",
+        "privacy",
+        "delete"
+      ],
+      "search_profile": {
+        "phrases": [
+          "old name",
+          "erase my name",
+          "remove my name",
+          "right to be forgotten",
+          "name from the internet",
+          "erase my deadname"
+        ],
+        "strong": [
+          "deadname"
+        ],
+        "weak": [
+          "erase",
+          "remove",
+          "delete",
+          "internet",
+          "online",
+          "google",
+          "name",
+          "privacy",
+          "ಹೆಸರು",
+          "ಹೆಸರನ್ನು",
+          "ಇಂಟರ್ನೆಟ್"
+        ]
+      },
+      "en": {
+        "title": "how do i erase my deadname from the internet?",
+        "short": "honestly: there is no single erase button, and no indian law called the right to be forgotten. it is platform by platform, and sometimes court by court.",
+        "points": [
+          "start where the name appears: ask the website, school, employer or publisher to update or remove it, with your updated id if you have one.",
+          "search engines can sometimes de-index a page for your name, so it stops showing up in searches even if the page still exists.",
+          "courts have treated being forgotten as part of privacy under article 21, and have ordered names masked or de-indexed in some cases — but they decide case by case.",
+          "the data protection act (dpdp) gives a right to ask companies to erase personal data you gave them, but that right is scheduled to start on 13 may 2027, and it has exceptions where a law requires keeping records."
+        ],
+        "steps": [
+          "make a list of every url where your deadname appears, with screenshots and dates.",
+          "write to each site first. keep copies of what you sent and any reply.",
+          "if a site refuses and the harm is serious, ask legal aid (15100) whether a court route makes sense."
+        ],
+        "watch": "changing your name on official documents first makes every later request easier. nobody can promise complete erasure — beware anyone who does."
+      },
+      "kn": {
+        "title": "ಇಂಟರ್ನೆಟ್‌ನಿಂದ ನನ್ನ ಹಳೆಯ ಹೆಸರನ್ನು ಹೇಗೆ ಅಳಿಸುವುದು?",
+        "short": "ನಿಜ ಹೇಳಬೇಕೆಂದರೆ ಒಂದೇ ಅಳಿಸುವ ಬಟನ್ ಇಲ್ಲ. 'ಮರೆತುಹೋಗುವ ಹಕ್ಕು' ಎಂಬ ಕಾನೂನೂ ಭಾರತದಲ್ಲಿ ಇಲ್ಲ. ಒಂದೊಂದೇ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಕೇಳಬೇಕು.",
+        "points": [
+          "ಹೆಸರು ಕಾಣಿಸುವ ಕಡೆ ಮೊದಲು ಕೇಳಿ: ವೆಬ್‌ಸೈಟ್, ಶಾಲೆ, ಉದ್ಯೋಗದಾತ ಅಥವಾ ಪ್ರಕಾಶಕರಿಗೆ ನವೀಕರಿಸಲು ಅಥವಾ ತೆಗೆಯಲು ಬರೆಯಿರಿ.",
+          "ಸರ್ಚ್ ಎಂಜಿನ್‌ಗಳು ಕೆಲವೊಮ್ಮೆ ನಿಮ್ಮ ಹೆಸರಿನ ಹುಡುಕಾಟದಿಂದ ಪುಟವನ್ನು ತೆಗೆಯಬಹುದು.",
+          "ನ್ಯಾಯಾಲಯಗಳು ಕೆಲವು ಪ್ರಕರಣಗಳಲ್ಲಿ ಹೆಸರು ಮರೆಮಾಚಲು ಅಥವಾ ತೆಗೆಯಲು ಆದೇಶಿಸಿವೆ, ಆದರೆ ಪ್ರತಿ ಪ್ರಕರಣವೂ ಬೇರೆ.",
+          "ಡೇಟಾ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆಯ (dpdp) ಅಳಿಸುವ ಹಕ್ಕು 13 ಮೇ 2027ರಿಂದ ಆರಂಭವಾಗಲಿದೆ."
+        ],
+        "steps": [
+          "ಹಳೆಯ ಹೆಸರು ಕಾಣಿಸುವ ಎಲ್ಲಾ ಲಿಂಕ್‌ಗಳ ಪಟ್ಟಿ ಮಾಡಿ, ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಇಟ್ಟುಕೊಳ್ಳಿ.",
+          "ಪ್ರತಿ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಮೊದಲು ಬರೆಯಿರಿ. ಪ್ರತಿಗಳನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ.",
+          "ನಿರಾಕರಿಸಿದರೆ ಮತ್ತು ಹಾನಿ ಗಂಭೀರವಾಗಿದ್ದರೆ, ಕಾನೂನು ನೆರವಿಗೆ 15100 ಕರೆ ಮಾಡಿ."
+        ],
+        "watch": "ಮೊದಲು ಅಧಿಕೃತ ದಾಖಲೆಗಳಲ್ಲಿ ಹೆಸರು ಬದಲಾಯಿಸಿದರೆ ಮುಂದಿನ ಕೆಲಸ ಸುಲಭ. ಸಂಪೂರ್ಣ ಅಳಿಸುವಿಕೆಯ ಭರವಸೆ ಯಾರೂ ಕೊಡಲಾರರು."
+      },
+      "sources": [
+        {
+          "id": "rightForgotten",
+          "label": "is there a right to be forgotten in india? — dpdp erasure and its limits",
+          "url": "https://dpdpr.in/learn/basics/is-there-a-right-to-be-forgotten-in-india/"
+        }
+      ]
+    },
+    {
+      "id": "not-a-crime",
+      "category": "core rights",
+      "keywords": [
+        "crime",
+        "illegal",
+        "gay",
+        "lesbian",
+        "sex",
+        "section",
+        "377",
+        "police",
+        "arrest",
+        "consensual",
+        "adults",
+        "legal"
+      ],
+      "search_profile": {
+        "phrases": [
+          "is being queer a crime",
+          "section 377",
+          "is it illegal",
+          "consensual sex",
+          "being queer illegal"
+        ],
+        "strong": [
+          "crime",
+          "criminal",
+          "illegal",
+          "377",
+          "ಅಪರಾಧ"
+        ],
+        "weak": [
+          "police",
+          "arrest",
+          "arrested",
+          "jail",
+          "consensual",
+          "sex",
+          "adults"
+        ]
+      },
+      "en": {
+        "title": "is being queer a crime in india?",
+        "short": "no. consensual sex between adults in private is not a crime. the supreme court said so in 2018, and the new criminal code has no section 377 at all.",
+        "points": [
+          "in navtej singh johar v. union of india (2018), the supreme court read down section 377 so it no longer covers consensual acts between adults.",
+          "the court grounded this in equality, non-discrimination, expression and personal liberty — articles 14, 15, 19 and 21.",
+          "the bharatiya nyaya sanhita, in force since 1 july 2024, does not contain an equivalent of section 377.",
+          "this protects consensual adult relationships. it does not by itself create marriage, adoption or anti-discrimination rights — those are separate cards."
+        ],
+        "steps": [
+          "if police threaten you over a consensual adult relationship, note names, station and time.",
+          "you can complain in writing to the superintendent of police, and call legal aid on 15100.",
+          "in immediate danger, call 112."
+        ],
+        "watch": "decriminalisation is not the same as full equality. some protections are still missing, and this app names those gaps instead of pretending otherwise."
+      },
+      "kn": {
+        "title": "ಭಾರತದಲ್ಲಿ ಕ್ವೀರ್ ಆಗಿರುವುದು ಅಪರಾಧವೇ?",
+        "short": "ಇಲ್ಲ. ವಯಸ್ಕರ ನಡುವಿನ ಒಪ್ಪಿಗೆಯ ಸಂಬಂಧ ಅಪರಾಧವಲ್ಲ. 2018ರಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಹಾಗೆ ಹೇಳಿದೆ, ಹೊಸ ಕ್ರಿಮಿನಲ್ ಕೋಡ್‌ನಲ್ಲಿ ಸೆಕ್ಷನ್ 377 ಇಲ್ಲವೇ ಇಲ್ಲ.",
+        "points": [
+          "ನವತೇಜ್ ಸಿಂಗ್ ಜೋಹರ್ ಪ್ರಕರಣದಲ್ಲಿ (2018) ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಸೆಕ್ಷನ್ 377 ಅನ್ನು ವಯಸ್ಕರ ಒಪ್ಪಿಗೆಯ ಕೃತ್ಯಗಳಿಗೆ ಅನ್ವಯವಾಗದಂತೆ ಓದಿದೆ.",
+          "ಇದು ಸಮಾನತೆ, ತಾರತಮ್ಯ-ರಹಿತತೆ, ಅಭಿವ್ಯಕ್ತಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಸ್ವಾತಂತ್ರ್ಯದ ಮೇಲೆ ಆಧಾರಿತವಾಗಿದೆ.",
+          "1 ಜುಲೈ 2024ರಿಂದ ಜಾರಿಯಲ್ಲಿರುವ ಭಾರತೀಯ ನ್ಯಾಯ ಸಂಹಿತೆಯಲ್ಲಿ ಸೆಕ್ಷನ್ 377ರಂತಹ ನಿಯಮವಿಲ್ಲ.",
+          "ಇದು ಮದುವೆ ಅಥವಾ ದತ್ತು ಹಕ್ಕುಗಳನ್ನು ಕೊಡುವುದಿಲ್ಲ — ಅವು ಬೇರೆ ವಿಷಯಗಳು."
+        ],
+        "steps": [
+          "ಪೊಲೀಸರು ಬೆದರಿಸಿದರೆ ಹೆಸರು, ಠಾಣೆ ಮತ್ತು ಸಮಯ ಬರೆದಿಡಿ.",
+          "ಪೊಲೀಸ್ ಅಧೀಕ್ಷಕರಿಗೆ ಲಿಖಿತ ದೂರು ಕೊಡಬಹುದು. ಕಾನೂನು ನೆರವಿಗೆ 15100.",
+          "ತಕ್ಷಣದ ಅಪಾಯವಿದ್ದರೆ 112 ಕರೆ ಮಾಡಿ."
+        ],
+        "watch": "ಅಪರಾಧಮುಕ್ತಿ ಎಂದರೆ ಸಂಪೂರ್ಣ ಸಮಾನತೆ ಅಲ್ಲ. ಕೆಲವು ರಕ್ಷಣೆಗಳು ಇನ್ನೂ ಇಲ್ಲ."
+      },
+      "sources": [
+        {
+          "id": "lgbtRights",
+          "label": "lgbt rights in india — navtej (2018) and supriyo (2023)",
+          "url": "https://legalclarity.org/lgbt-rights-in-india-laws-protections-recognition/"
+        },
+        {
+          "id": "policeProtection",
+          "label": "police protection for couples facing family threats",
+          "url": "https://legalfirms.in/guides/couples-police-protection-lgbtq/"
+        }
+      ]
+    },
+    {
+      "id": "marriage",
+      "category": "relationships",
+      "keywords": [
+        "marriage",
+        "marry",
+        "partner",
+        "wedding",
+        "same",
+        "sex",
+        "civil",
+        "union",
+        "relationship",
+        "recognition",
+        "live",
+        "together"
+      ],
+      "search_profile": {
+        "phrases": [
+          "marry my partner",
+          "same sex marriage",
+          "civil union",
+          "live together",
+          "living together",
+          "marry my"
+        ],
+        "strong": [
+          "marriage",
+          "marry",
+          "married",
+          "wedding",
+          "ಮದುವೆ",
+          "ಮದುವೆಯಾಗಬಹುದೇ"
+        ],
+        "weak": [
+          "partner",
+          "couple",
+          "spouse",
+          "husband",
+          "wife",
+          "relationship",
+          "together",
+          "ಸಂಗಾತಿ"
+        ]
+      },
+      "en": {
+        "title": "can i marry my same-sex partner in india?",
+        "short": "not yet, under current law. in 2023 the supreme court left marriage equality to parliament. but living together as adults is protected from harassment.",
+        "points": [
+          "in supriyo v. union of india (2023), five judges declined to read same-sex couples into the special marriage act and held there is no fundamental right to marry. review petitions were dismissed in january 2025.",
+          "the court did affirm that queer people may choose a partner and live together, and directed that police must not harass queer couples or force someone back to their natal family.",
+          "because there is no marriage or civil union law, things married couples get automatically — inheritance, hospital next-of-kin, joint adoption — do not flow automatically. wills and nominations can cover some of this.",
+          "a transgender person in a heterosexual relationship may marry under existing marriage laws, though how this sits with the 2026 amendment is now before the supreme court."
+        ],
+        "steps": [
+          "protect what you can on paper: wills, nominees, joint accounts where possible.",
+          "if family or police harass you for living together, see the family threats card.",
+          "ask legal aid (15100) before signing anything a registrar or official offers you."
+        ],
+        "watch": "anyone promising a legally valid same-sex marriage certificate in india today is, at best, mistaken. check before you pay."
+      },
+      "kn": {
+        "title": "ಭಾರತದಲ್ಲಿ ನನ್ನ ಸಲಿಂಗ ಸಂಗಾತಿಯನ್ನು ಮದುವೆಯಾಗಬಹುದೇ?",
+        "short": "ಇನ್ನೂ ಇಲ್ಲ. 2023ರಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಮದುವೆ ಸಮಾನತೆಯನ್ನು ಸಂಸತ್ತಿಗೆ ಬಿಟ್ಟಿದೆ. ಆದರೆ ವಯಸ್ಕರಾಗಿ ಒಟ್ಟಿಗೆ ವಾಸಿಸುವುದಕ್ಕೆ ಕಿರುಕುಳದಿಂದ ರಕ್ಷಣೆ ಇದೆ.",
+        "points": [
+          "ಸುಪ್ರಿಯೋ ಪ್ರಕರಣದಲ್ಲಿ (2023) ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ವಿಶೇಷ ಮದುವೆ ಕಾಯ್ದೆಯಲ್ಲಿ ಸಲಿಂಗ ದಂಪತಿಗಳನ್ನು ಸೇರಿಸಲು ನಿರಾಕರಿಸಿದೆ.",
+          "ಆದರೆ ಕ್ವೀರ್ ಜನರು ಸಂಗಾತಿಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಒಟ್ಟಿಗೆ ವಾಸಿಸಬಹುದು, ಪೊಲೀಸರು ಕಿರುಕುಳ ಕೊಡಬಾರದು ಎಂದು ಕೋರ್ಟ್ ಹೇಳಿದೆ.",
+          "ಮದುವೆ ಕಾನೂನು ಇಲ್ಲದ ಕಾರಣ ಆಸ್ತಿ, ಆಸ್ಪತ್ರೆ ಹಕ್ಕುಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸಿಗುವುದಿಲ್ಲ. ಉಯಿಲು ಮತ್ತು ನಾಮಿನಿ ಕೆಲವನ್ನು ಸರಿಪಡಿಸಬಹುದು."
+        ],
+        "steps": [
+          "ಉಯಿಲು, ನಾಮಿನಿ ಮುಂತಾದ ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಿ.",
+          "ಕುಟುಂಬ ಅಥವಾ ಪೊಲೀಸರ ಕಿರುಕುಳವಿದ್ದರೆ ಕುಟುಂಬ ಬೆದರಿಕೆ ಕಾರ್ಡ್ ನೋಡಿ.",
+          "ಯಾವುದಕ್ಕೂ ಸಹಿ ಮಾಡುವ ಮೊದಲು ಕಾನೂನು ನೆರವು ಕೇಳಿ (15100)."
+        ],
+        "watch": "ಇಂದು ಭಾರತದಲ್ಲಿ ಕಾನೂನುಬದ್ಧ ಸಲಿಂಗ ಮದುವೆ ಪ್ರಮಾಣಪತ್ರ ಕೊಡುತ್ತೇವೆ ಎನ್ನುವವರನ್ನು ನಂಬಬೇಡಿ."
+      },
+      "sources": [
+        {
+          "id": "lgbtRights",
+          "label": "lgbt rights in india — navtej (2018) and supriyo (2023)",
+          "url": "https://legalclarity.org/lgbt-rights-in-india-laws-protections-recognition/"
+        },
+        {
+          "id": "policeProtection",
+          "label": "police protection for couples facing family threats",
+          "url": "https://legalfirms.in/guides/couples-police-protection-lgbtq/"
+        }
+      ]
+    },
+    {
+      "id": "trans-id",
+      "category": "identity + documents",
+      "keywords": [
+        "trans",
+        "transgender",
+        "id",
+        "certificate",
+        "gender",
+        "identity",
+        "self",
+        "identification",
+        "nalsa",
+        "documents",
+        "name",
+        "change",
+        "amendment"
+      ],
+      "search_profile": {
+        "phrases": [
+          "gender identity",
+          "trans id",
+          "id card",
+          "identity card",
+          "name change",
+          "change my name",
+          "change gender",
+          "self identification",
+          "transgender certificate",
+          "gender certificate"
+        ],
+        "strong": [
+          "nalsa",
+          "aadhaar"
+        ],
+        "weak": [
+          "trans",
+          "transgender",
+          "gender",
+          "identity",
+          "id",
+          "documents",
+          "document",
+          "certificate",
+          "name",
+          "passport",
+          "ಟ್ರಾನ್ಸ್",
+          "ಗುರುತು",
+          "ಗುರುತಿನ"
+        ]
+      },
+      "en": {
+        "title": "can i get id that matches my gender?",
+        "short": "this is unsettled law right now. self-identification was recognised by the supreme court in nalsa, removed by the 2026 amendment, and is currently under supreme court challenge. i will not pretend otherwise.",
+        "points": [
+          "in nalsa v. union of india (2014), the supreme court recognised that gender identity is a matter of self-determination, rooted in dignity and autonomy.",
+          "the transgender persons act, 2019 originally carried a right to self-perceived gender identity, with a certificate process through the district magistrate.",
+          "the 2026 amendment deleted that right and narrowed the legal definition to specified socio-cultural identities, specified intersex variations, and people compelled through certain medical procedures.",
+          "petitions challenging the amendment are pending in the supreme court. in december 2026 the court issued notice on a further petition by feminist groups and tagged it with the others. no final verdict yet."
+        ],
+        "steps": [
+          "before applying anywhere, check the current status — it may change while the case is pending.",
+          "keep copies of every document and application, with dates.",
+          "ask legal aid (15100) or a trusted community organisation to review your options first."
+        ],
+        "watch": "do not rely on old guides, including screenshots of this card. this is the fastest-moving area in the whole app."
+      },
+      "kn": {
+        "title": "ನನ್ನ ಲಿಂಗಕ್ಕೆ ಹೊಂದುವ ಗುರುತಿನ ಚೀಟಿ ಸಿಗಬಹುದೇ?",
+        "short": "ಇದು ಈಗ ಅನಿಶ್ಚಿತ ಕಾನೂನು. ಸ್ವಯಂ-ಗುರುತಿಸುವಿಕೆಯನ್ನು ನಾಲ್ಸಾ ಪ್ರಕರಣದಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಗುರುತಿಸಿತ್ತು, 2026ರ ತಿದ್ದುಪಡಿ ಅದನ್ನು ತೆಗೆದುಹಾಕಿದೆ, ಮತ್ತು ಈಗ ಅದು ಸುಪ್ರೀಂ ಕೋರ್ಟ್‌ನಲ್ಲಿ ಪ್ರಶ್ನಿಸಲ್ಪಟ್ಟಿದೆ.",
+        "points": [
+          "ನಾಲ್ಸಾ ಪ್ರಕರಣದಲ್ಲಿ (2014) ಲಿಂಗ ಗುರುತು ಸ್ವಯಂ-ನಿರ್ಧಾರದ ವಿಷಯ ಎಂದು ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಹೇಳಿತ್ತು.",
+          "2019ರ ಕಾಯ್ದೆಯಲ್ಲಿ ಸ್ವಯಂ-ಗ್ರಹಿಸಿದ ಲಿಂಗ ಗುರುತಿನ ಹಕ್ಕು ಇತ್ತು.",
+          "2026ರ ತಿದ್ದುಪಡಿ ಆ ಹಕ್ಕನ್ನು ತೆಗೆದುಹಾಕಿ ವ್ಯಾಖ್ಯಾನವನ್ನು ಕಿರಿದಾಗಿಸಿದೆ.",
+          "ತಿದ್ದುಪಡಿಯ ವಿರುದ್ಧ ಅರ್ಜಿಗಳು ಸುಪ್ರೀಂ ಕೋರ್ಟ್‌ನಲ್ಲಿ ಬಾಕಿ ಇವೆ. ಡಿಸೆಂಬರ್ 2026ರಲ್ಲಿ ಮತ್ತೊಂದು ಅರ್ಜಿಗೆ ನೋಟಿಸ್ ನೀಡಲಾಗಿದೆ. ಅಂತಿಮ ತೀರ್ಪು ಇನ್ನೂ ಇಲ್ಲ."
+        ],
+        "steps": [
+          "ಅರ್ಜಿ ಹಾಕುವ ಮೊದಲು ಪ್ರಸ್ತುತ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+          "ಎಲ್ಲಾ ದಾಖಲೆಗಳ ಪ್ರತಿಗಳನ್ನು ದಿನಾಂಕದೊಂದಿಗೆ ಇಟ್ಟುಕೊಳ್ಳಿ.",
+          "ಮೊದಲು ಕಾನೂನು ನೆರವು (15100) ಅಥವಾ ನಂಬಿಕಸ್ಥ ಸಮುದಾಯ ಸಂಘಟನೆಯನ್ನು ಕೇಳಿ."
+        ],
+        "watch": "ಹಳೆಯ ಮಾರ್ಗದರ್ಶಿಗಳನ್ನು ನಂಬಬೇಡಿ. ಈ ವಿಷಯ ಬೇಗ ಬದಲಾಗುತ್ತಿದೆ."
+      },
+      "sources": [
+        {
+          "id": "scObserver",
+          "label": "supreme court observer — challenge to the transgender persons amendment act, 2026",
+          "url": "https://www.scobserver.in/cases/challenge-to-the-transgender-persons-amendment-act-2026/"
+        },
+        {
+          "id": "liveLaw",
+          "label": "livelaw, 19 dec 2026 — feminist groups move supreme court on self-perceived gender identity",
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-transgender-persons-amendment-act-challenge-feminist-organizations-self-perceived-gender-identity-biological-sex-medical-board-563357"
+        },
+        {
+          "id": "transAct",
+          "label": "transgender persons (protection of rights) act, 2019 — full text (indian kanoon)",
+          "url": "https://indiankanoon.org/doc/112312707/"
+        }
+      ]
+    },
+    {
+      "id": "family-police",
+      "category": "safety",
+      "keywords": [
+        "family",
+        "parents",
+        "threat",
+        "police",
+        "protection",
+        "locked",
+        "home",
+        "forced",
+        "marriage",
+        "harassment",
+        "couple",
+        "safety"
+      ],
+      "search_profile": {
+        "phrases": [
+          "family threatening",
+          "family threats",
+          "forced marriage",
+          "locked at home",
+          "police protection",
+          "parents threatening",
+          "family is threatening",
+          "ಕುಟುಂಬ ಬೆದರಿಕೆ"
+        ],
+        "strong": [
+          "police",
+          "habeas",
+          "ಪೊಲೀಸ್",
+          "ಬೆದರಿಕೆ"
+        ],
+        "weak": [
+          "family",
+          "parents",
+          "mother",
+          "father",
+          "threat",
+          "threatening",
+          "threatened",
+          "threats",
+          "forced",
+          "locked",
+          "home",
+          "couple",
+          "protection",
+          "harassment",
+          "ಕುಟುಂಬ"
+        ]
+      },
+      "en": {
+        "title": "my family is threatening me over my relationship. what can i do?",
+        "short": "as an adult, you choose where and with whom you live. family consent is not required, and police are meant to protect you, not hand you back.",
+        "points": [
+          "two adults can live together by choice. the supreme court has directed police and district officials to protect adults threatened because of that choice.",
+          "in supriyo (2023), the court said police must not harass queer couples, must not force a queer person back to their natal family, and should make a preliminary inquiry before registering an fir about the relationship.",
+          "if someone is held at home against their will, a habeas corpus petition asks the high court to have them brought before it and heard directly.",
+          "a high court can also order police protection on a petition, and legal aid can cover a lawyer if you qualify."
+        ],
+        "steps": [
+          "in immediate danger, call 112.",
+          "complain in writing to the station house officer and the superintendent of police. keep a copy with a date stamp if you can.",
+          "tell a trusted person where you are, and keep id and essential documents with you or photographed safely.",
+          "call legal aid on 15100 about protection or habeas corpus."
+        ],
+        "watch": "if going to a police station feels unsafe, go with a trusted person or organisation, or write to the superintendent of police instead."
+      },
+      "kn": {
+        "title": "ನನ್ನ ಸಂಬಂಧದ ಬಗ್ಗೆ ಕುಟುಂಬ ಬೆದರಿಸುತ್ತಿದೆ. ಏನು ಮಾಡಲಿ?",
+        "short": "ವಯಸ್ಕರಾಗಿ, ಎಲ್ಲಿ ಮತ್ತು ಯಾರೊಂದಿಗೆ ವಾಸಿಸಬೇಕು ಎಂಬುದು ನಿಮ್ಮ ಆಯ್ಕೆ. ಕುಟುಂಬದ ಒಪ್ಪಿಗೆ ಬೇಕಿಲ್ಲ. ಪೊಲೀಸರು ನಿಮ್ಮನ್ನು ರಕ್ಷಿಸಬೇಕು, ಕುಟುಂಬಕ್ಕೆ ಒಪ್ಪಿಸಬಾರದು.",
+        "points": [
+          "ಇಬ್ಬರು ವಯಸ್ಕರು ಆಯ್ಕೆಯಿಂದ ಒಟ್ಟಿಗೆ ವಾಸಿಸಬಹುದು. ಬೆದರಿಕೆ ಎದುರಿಸುವ ವಯಸ್ಕರನ್ನು ರಕ್ಷಿಸಲು ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಪೊಲೀಸರಿಗೆ ನಿರ್ದೇಶಿಸಿದೆ.",
+          "ಸುಪ್ರಿಯೋ ಪ್ರಕರಣದಲ್ಲಿ (2023) ಕ್ವೀರ್ ದಂಪತಿಗಳಿಗೆ ಕಿರುಕುಳ ಕೊಡಬಾರದು, ಕುಟುಂಬಕ್ಕೆ ಬಲವಂತವಾಗಿ ಕಳುಹಿಸಬಾರದು ಎಂದು ಕೋರ್ಟ್ ಹೇಳಿದೆ.",
+          "ಯಾರನ್ನಾದರೂ ಇಚ್ಛೆಗೆ ವಿರುದ್ಧವಾಗಿ ಮನೆಯಲ್ಲಿ ಬಂಧಿಸಿದ್ದರೆ, ಹೇಬಿಯಸ್ ಕಾರ್ಪಸ್ ಅರ್ಜಿಯಿಂದ ಹೈಕೋರ್ಟ್ ಅವರನ್ನು ಕರೆಸಿ ಕೇಳಬಹುದು.",
+          "ಹೈಕೋರ್ಟ್ ಪೊಲೀಸ್ ರಕ್ಷಣೆಗೂ ಆದೇಶಿಸಬಹುದು."
+        ],
+        "steps": [
+          "ತಕ್ಷಣದ ಅಪಾಯವಿದ್ದರೆ 112 ಕರೆ ಮಾಡಿ.",
+          "ಠಾಣಾಧಿಕಾರಿ ಮತ್ತು ಪೊಲೀಸ್ ಅಧೀಕ್ಷಕರಿಗೆ ಲಿಖಿತ ದೂರು ಕೊಡಿ. ಪ್ರತಿಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ.",
+          "ನಂಬಿಕಸ್ಥ ವ್ಯಕ್ತಿಗೆ ನೀವು ಎಲ್ಲಿದ್ದೀರಿ ಎಂದು ತಿಳಿಸಿ. ಗುರುತಿನ ದಾಖಲೆಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಿ.",
+          "ರಕ್ಷಣೆ ಬಗ್ಗೆ ಕಾನೂನು ನೆರವಿಗೆ 15100 ಕರೆ ಮಾಡಿ."
+        ],
+        "watch": "ಪೊಲೀಸ್ ಠಾಣೆಗೆ ಹೋಗುವುದು ಅಸುರಕ್ಷಿತವೆನಿಸಿದರೆ, ನಂಬಿಕಸ್ಥ ವ್ಯಕ್ತಿಯೊಂದಿಗೆ ಹೋಗಿ ಅಥವಾ ಅಧೀಕ್ಷಕರಿಗೆ ಬರೆಯಿರಿ."
+      },
+      "sources": [
+        {
+          "id": "familyThreat",
+          "label": "my family is threatening me over my relationship — plain-language guide",
+          "url": "https://inplainterms.in/know-your-rights/safety-abuse-and-harassment/my-family-is-threatening-me-over-my-relationship"
+        },
+        {
+          "id": "policeProtection",
+          "label": "police protection for couples facing family threats",
+          "url": "https://legalfirms.in/guides/couples-police-protection-lgbtq/"
+        }
+      ]
+    },
+    {
+      "id": "work-housing",
+      "category": "work + housing",
+      "keywords": [
+        "job",
+        "work",
+        "office",
+        "fired",
+        "employer",
+        "housing",
+        "rent",
+        "landlord",
+        "house",
+        "discrimination",
+        "workplace"
+      ],
+      "search_profile": {
+        "phrases": [
+          "fired for",
+          "refused a house",
+          "rent a house",
+          "landlord refused",
+          "job discrimination",
+          "fired from"
+        ],
+        "strong": [
+          "fired",
+          "job",
+          "rent",
+          "landlord",
+          "workplace",
+          "employer",
+          "housing",
+          "ಕೆಲಸ",
+          "ಬಾಡಿಗೆ"
+        ],
+        "weak": [
+          "work",
+          "office",
+          "house",
+          "home",
+          "discrimination",
+          "discriminated",
+          "refused",
+          "boss",
+          "salary",
+          "ಮನೆ"
+        ]
+      },
+      "en": {
+        "title": "can i be fired or refused a house for being queer?",
+        "short": "it depends who you are and who is refusing. trans people have a specific law. for sexual orientation, india has no comprehensive anti-discrimination law for private employers or landlords — an honest gap.",
+        "points": [
+          "the transgender persons act, 2019 bars discrimination in employment and in renting, buying or occupying property, and requires establishments to have a complaint officer. who counts as transgender is contested after the 2026 amendment.",
+          "government employers are bound by constitutional equality (articles 14, 15, 16), which courts have read to cover sexual orientation and gender identity.",
+          "private employers: no dedicated statute for sexual orientation. your contract and company policy may still protect you, and breaching them can be challenged.",
+          "housing: no law forbids renting to two adults of the same sex, and adults may live together. but there is also no specific law stopping a landlord refusing you for your sexual orientation."
+        ],
+        "steps": [
+          "keep evidence: emails, messages, offer letters, rent listings, dates and witnesses.",
+          "use internal routes first if they exist: hr, grievance or complaint officer, equal opportunity policy.",
+          "ask legal aid (15100) what your contract, tenancy agreement or state law allows."
+        ],
+        "watch": "being out at work or to a landlord is your decision. safety first — a legal right you cannot safely use today may still be usable later, with evidence kept."
+      },
+      "kn": {
+        "title": "ಕ್ವೀರ್ ಎಂಬ ಕಾರಣಕ್ಕೆ ಕೆಲಸದಿಂದ ತೆಗೆಯಬಹುದೇ, ಮನೆ ನಿರಾಕರಿಸಬಹುದೇ?",
+        "short": "ಅದು ನೀವು ಯಾರು ಮತ್ತು ನಿರಾಕರಿಸುವವರು ಯಾರು ಎಂಬುದರ ಮೇಲೆ ಅವಲಂಬಿತ. ಟ್ರಾನ್ಸ್ ಜನರಿಗೆ ನಿರ್ದಿಷ್ಟ ಕಾನೂನು ಇದೆ. ಲೈಂಗಿಕ ದೃಷ್ಟಿಕೋನಕ್ಕೆ ಸಮಗ್ರ ತಾರತಮ್ಯ-ವಿರೋಧಿ ಕಾನೂನು ಭಾರತದಲ್ಲಿ ಇಲ್ಲ.",
+        "points": [
+          "2019ರ ಟ್ರಾನ್ಸ್ ಕಾಯ್ದೆ ಉದ್ಯೋಗ ಮತ್ತು ಮನೆ ಬಾಡಿಗೆ/ಖರೀದಿಯಲ್ಲಿ ತಾರತಮ್ಯವನ್ನು ನಿಷೇಧಿಸುತ್ತದೆ. ಆದರೆ 2026ರ ತಿದ್ದುಪಡಿಯ ನಂತರ ವ್ಯಾಖ್ಯಾನ ಪ್ರಶ್ನಿಸಲ್ಪಟ್ಟಿದೆ.",
+          "ಸರ್ಕಾರಿ ಉದ್ಯೋಗದಾತರು ಸಾಂವಿಧಾನಿಕ ಸಮಾನತೆಗೆ ಬದ್ಧರು.",
+          "ಖಾಸಗಿ ಉದ್ಯೋಗದಾತರಿಗೆ ಲೈಂಗಿಕ ದೃಷ್ಟಿಕೋನದ ಬಗ್ಗೆ ನಿರ್ದಿಷ್ಟ ಕಾನೂನು ಇಲ್ಲ. ನಿಮ್ಮ ಒಪ್ಪಂದ ಮತ್ತು ಕಂಪನಿ ನೀತಿ ರಕ್ಷಿಸಬಹುದು.",
+          "ಇಬ್ಬರು ವಯಸ್ಕರಿಗೆ ಮನೆ ಬಾಡಿಗೆಗೆ ಕೊಡುವುದನ್ನು ಯಾವ ಕಾನೂನೂ ನಿಷೇಧಿಸುವುದಿಲ್ಲ. ಆದರೆ ಮಾಲೀಕರ ನಿರಾಕರಣೆಯನ್ನು ತಡೆಯುವ ನಿರ್ದಿಷ್ಟ ಕಾನೂನೂ ಇಲ್ಲ."
+        ],
+        "steps": [
+          "ಸಾಕ್ಷ್ಯ ಇಟ್ಟುಕೊಳ್ಳಿ: ಇಮೇಲ್, ಸಂದೇಶ, ದಿನಾಂಕ, ಸಾಕ್ಷಿಗಳು.",
+          "ಆಂತರಿಕ ದೂರು ಮಾರ್ಗಗಳನ್ನು ಬಳಸಿ: hr, ದೂರು ಅಧಿಕಾರಿ.",
+          "ನಿಮ್ಮ ಒಪ್ಪಂದ ಏನು ಹೇಳುತ್ತದೆ ಎಂದು ಕಾನೂನು ನೆರವು ಕೇಳಿ (15100)."
+        ],
+        "watch": "ಕೆಲಸದಲ್ಲಿ ಅಥವಾ ಮಾಲೀಕರ ಮುಂದೆ ಬಹಿರಂಗವಾಗುವುದು ನಿಮ್ಮ ನಿರ್ಧಾರ. ಸುರಕ್ಷತೆ ಮೊದಲು."
+      },
+      "sources": [
+        {
+          "id": "workHousing",
+          "label": "lgbtq+ rights at work, housing and healthcare in india (updated 22 nov 2026)",
+          "url": "https://lexfolio.in/lgbtq-rights-work-housing-healthcare-india/"
+        },
+        {
+          "id": "transAct",
+          "label": "transgender persons (protection of rights) act, 2019 — full text (indian kanoon)",
+          "url": "https://indiankanoon.org/doc/112312707/"
+        }
+      ]
+    },
+    {
+      "id": "conversion",
+      "category": "health + safety",
+      "keywords": [
+        "conversion",
+        "therapy",
+        "cure",
+        "psychiatrist",
+        "counsellor",
+        "forced",
+        "treatment",
+        "change",
+        "sexuality",
+        "gender"
+      ],
+      "search_profile": {
+        "phrases": [
+          "conversion therapy",
+          "cure my sexuality",
+          "cure me",
+          "change my sexuality",
+          "make me straight",
+          "cure my gender"
+        ],
+        "strong": [
+          "conversion",
+          "psychiatrist",
+          "counsellor",
+          "counselor",
+          "cure"
+        ],
+        "weak": [
+          "therapy",
+          "sexuality",
+          "straight",
+          "cisgender",
+          "forced",
+          "treatment"
+        ]
+      },
+      "en": {
+        "title": "someone wants to 'cure' my sexuality or gender. is that allowed?",
+        "short": "being queer is not an illness. a high court has ordered attempts to medically cure queer people to stop, and doctors who do conversion therapy commit professional misconduct.",
+        "points": [
+          "in s. sushma v. commissioner of police (2021), the madras high court directed that attempts to medically cure or change sexual orientation or gender identity be prohibited, with action against professionals.",
+          "in august 2022, following that order, the national medical commission told state medical councils that conversion therapy is professional misconduct for registered doctors.",
+          "honest limit: this is a court order plus a regulator's rule, not a criminal law passed by parliament. it binds licensed doctors far more clearly than faith healers or unlicensed practitioners.",
+          "force, confinement or violence used to change you are separate wrongs — see the family threats card."
+        ],
+        "steps": [
+          "if you can, leave and go somewhere safe. in danger, call 112.",
+          "keep prescriptions, messages, bills and the practitioner's name and registration number if shown.",
+          "complain in writing to the state medical council where the doctor is registered, and ask legal aid (15100) for help."
+        ],
+        "watch": "affirmative counselling supports you as you are. any treatment promising to make you straight or cisgender is conversion therapy, whatever it calls itself."
+      },
+      "kn": {
+        "title": "ನನ್ನ ಲೈಂಗಿಕತೆ ಅಥವಾ ಲಿಂಗವನ್ನು 'ಗುಣಪಡಿಸಲು' ಯಾರಾದರೂ ಬಯಸುತ್ತಾರೆ. ಅದು ಸರಿಯೇ?",
+        "short": "ಕ್ವೀರ್ ಆಗಿರುವುದು ಕಾಯಿಲೆಯಲ್ಲ. ವೈದ್ಯಕೀಯವಾಗಿ 'ಗುಣಪಡಿಸುವ' ಪ್ರಯತ್ನಗಳನ್ನು ನಿಲ್ಲಿಸಲು ಹೈಕೋರ್ಟ್ ಆದೇಶಿಸಿದೆ. ಪರಿವರ್ತನೆ ಚಿಕಿತ್ಸೆ ಮಾಡುವ ವೈದ್ಯರು ವೃತ್ತಿಪರ ದುರ್ವರ್ತನೆ ಮಾಡಿದಂತಾಗುತ್ತದೆ.",
+        "points": [
+          "ಎಸ್. ಸುಷ್ಮಾ ಪ್ರಕರಣದಲ್ಲಿ (2021) ಮದ್ರಾಸ್ ಹೈಕೋರ್ಟ್ ಲೈಂಗಿಕ ದೃಷ್ಟಿಕೋನ ಅಥವಾ ಲಿಂಗ ಗುರುತನ್ನು ಬದಲಾಯಿಸುವ ವೈದ್ಯಕೀಯ ಪ್ರಯತ್ನಗಳನ್ನು ನಿಷೇಧಿಸಲು ನಿರ್ದೇಶಿಸಿದೆ.",
+          "ಆಗಸ್ಟ್ 2022ರಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ವೈದ್ಯಕೀಯ ಆಯೋಗ ಪರಿವರ್ತನೆ ಚಿಕಿತ್ಸೆ ವೃತ್ತಿಪರ ದುರ್ವರ್ತನೆ ಎಂದು ರಾಜ್ಯ ಪರಿಷತ್ತುಗಳಿಗೆ ತಿಳಿಸಿದೆ.",
+          "ಮಿತಿ: ಇದು ಸಂಸತ್ತು ಮಾಡಿದ ಕ್ರಿಮಿನಲ್ ಕಾನೂನಲ್ಲ. ಪರವಾನಗಿ ಇರುವ ವೈದ್ಯರಿಗೆ ಇದು ಸ್ಪಷ್ಟವಾಗಿ ಅನ್ವಯಿಸುತ್ತದೆ.",
+          "ಬಲವಂತ, ಬಂಧನ ಅಥವಾ ಹಿಂಸೆ ಬೇರೆ ತಪ್ಪುಗಳು."
+        ],
+        "steps": [
+          "ಸಾಧ್ಯವಾದರೆ ಸುರಕ್ಷಿತ ಸ್ಥಳಕ್ಕೆ ಹೋಗಿ. ಅಪಾಯವಿದ್ದರೆ 112.",
+          "ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್, ಸಂದೇಶ, ಬಿಲ್ ಮತ್ತು ವೈದ್ಯರ ಹೆಸರನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ.",
+          "ರಾಜ್ಯ ವೈದ್ಯಕೀಯ ಪರಿಷತ್ತಿಗೆ ಲಿಖಿತ ದೂರು ಕೊಡಿ. ಕಾನೂನು ನೆರವಿಗೆ 15100."
+        ],
+        "watch": "ನೀವು ಇದ್ದಂತೆಯೇ ಬೆಂಬಲಿಸುವ ಸಲಹೆ ಒಳ್ಳೆಯದು. ನಿಮ್ಮನ್ನು ಬದಲಾಯಿಸುವ ಭರವಸೆ ಕೊಡುವ ಚಿಕಿತ್ಸೆ ಪರಿವರ್ತನೆ ಚಿಕಿತ್ಸೆಯೇ."
+      },
+      "sources": [
+        {
+          "id": "conversion",
+          "label": "conversion therapy can cost a doctor their licence — madras high court and nmc",
+          "url": "https://theunfiltered.in/en/magazine/gender/conversion-therapy-india-loophole/"
+        }
+      ]
+    },
+    {
+      "id": "will-nominee",
+      "category": "chosen family",
+      "keywords": [
+        "will",
+        "nominee",
+        "bank",
+        "insurance",
+        "partner",
+        "friend",
+        "chosen",
+        "family",
+        "assets",
+        "money",
+        "nomination"
+      ],
+      "search_profile": {
+        "phrases": [
+          "make a will",
+          "write a will",
+          "my will",
+          "nominee protect",
+          "bank nominee",
+          "chosen family"
+        ],
+        "strong": [
+          "nominee",
+          "nominees",
+          "nomination",
+          "ನಾಮಿನಿ",
+          "ಉಯಿಲು"
+        ],
+        "weak": [
+          "will",
+          "bank",
+          "insurance",
+          "partner",
+          "assets",
+          "money",
+          "account",
+          "accounts",
+          "ಸಂಗಾತಿ"
+        ]
+      },
+      "en": {
+        "title": "does naming my partner as nominee protect them?",
+        "short": "partly. a nominee is who the bank pays first — not always who finally owns the money. a will is what decides ownership. chosen family needs both.",
+        "points": [
+          "for bank deposits, shares and mutual funds, the nominee usually collects the money and holds it for the legal heirs. the supreme court confirmed in december 2023 that nomination does not override succession law.",
+          "life insurance is the main exception: if the nominee is a spouse, child or parent, they own the payout. a partner or friend nominee generally collects it for the heirs.",
+          "so nomination makes payment fast, but without a will your partner may still have to fight your legal heirs for ownership.",
+          "a valid will naming your partner or chosen family is the stronger protection, alongside updated nominees."
+        ],
+        "steps": [
+          "update nominees on bank accounts, insurance, pf and investments.",
+          "make a will that matches those nominations, with two witnesses.",
+          "tell your partner or a trusted person where the will and account list are kept."
+        ],
+        "watch": "rules vary by asset and by the personal law that applies to you. a short session with a lawyer is worth it here."
+      },
+      "kn": {
+        "title": "ಸಂಗಾತಿಯನ್ನು ನಾಮಿನಿ ಮಾಡಿದರೆ ಅವರಿಗೆ ರಕ್ಷಣೆ ಸಿಗುತ್ತದೆಯೇ?",
+        "short": "ಭಾಗಶಃ. ನಾಮಿನಿ ಎಂದರೆ ಬ್ಯಾಂಕ್ ಮೊದಲು ಯಾರಿಗೆ ಕೊಡುತ್ತದೆ ಎಂಬುದು — ಅಂತಿಮವಾಗಿ ಯಾರಿಗೆ ಸೇರುತ್ತದೆ ಎಂಬುದಲ್ಲ. ಉಯಿಲು ಮಾಲೀಕತ್ವವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.",
+        "points": [
+          "ಬ್ಯಾಂಕ್, ಷೇರು ಮತ್ತು ಮ್ಯೂಚುವಲ್ ಫಂಡ್‌ಗಳಲ್ಲಿ ನಾಮಿನಿ ಹಣವನ್ನು ಸಂಗ್ರಹಿಸಿ ಕಾನೂನು ವಾರಸುದಾರರಿಗಾಗಿ ಇಡುತ್ತಾರೆ. ಡಿಸೆಂಬರ್ 2023ರಲ್ಲಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಇದನ್ನು ದೃಢಪಡಿಸಿದೆ.",
+          "ಜೀವ ವಿಮೆ ಮುಖ್ಯ ಅಪವಾದ: ನಾಮಿನಿ ಪತಿ/ಪತ್ನಿ, ಮಗು ಅಥವಾ ಪೋಷಕರಾದರೆ ಹಣ ಅವರದೇ. ಸಂಗಾತಿ ಅಥವಾ ಸ್ನೇಹಿತರಾದರೆ ಸಾಮಾನ್ಯವಾಗಿ ವಾರಸುದಾರರಿಗಾಗಿ ಸಂಗ್ರಹಿಸುತ್ತಾರೆ.",
+          "ಉಯಿಲಿಲ್ಲದೆ ಸಂಗಾತಿ ವಾರಸುದಾರರೊಂದಿಗೆ ಹೋರಾಡಬೇಕಾಗಬಹುದು.",
+          "ಸಂಗಾತಿ ಅಥವಾ ಆಯ್ಕೆಮಾಡಿದ ಕುಟುಂಬದ ಹೆಸರಿನ ಮಾನ್ಯ ಉಯಿಲು ಬಲವಾದ ರಕ್ಷಣೆ."
+        ],
+        "steps": [
+          "ಬ್ಯಾಂಕ್, ವಿಮೆ, pf ಮತ್ತು ಹೂಡಿಕೆಗಳಲ್ಲಿ ನಾಮಿನಿ ನವೀಕರಿಸಿ.",
+          "ಅದಕ್ಕೆ ಹೊಂದುವ ಉಯಿಲು ಮಾಡಿ, ಇಬ್ಬರು ಸಾಕ್ಷಿಗಳೊಂದಿಗೆ.",
+          "ಉಯಿಲು ಎಲ್ಲಿದೆ ಎಂದು ನಂಬಿಕಸ್ಥ ವ್ಯಕ್ತಿಗೆ ತಿಳಿಸಿ."
+        ],
+        "watch": "ನಿಯಮಗಳು ಆಸ್ತಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಕಾನೂನಿನ ಮೇಲೆ ಬದಲಾಗುತ್ತವೆ. ವಕೀಲರ ಸಣ್ಣ ಸಲಹೆ ಉಪಯುಕ್ತ."
+      },
+      "sources": [
+        {
+          "id": "willNominee",
+          "label": "will vs nomination in india — does the nominee inherit?",
+          "url": "https://finplann.com/blog/estate-planning-will-vs-nomination-india/"
+        },
+        {
+          "id": "hinduSuccession",
+          "label": "hindu succession act — who inherits without a will",
+          "url": "https://aakhripal.com/blog/hindu-succession-act-who-inherits"
+        }
+      ]
+    }
+  ]
+}

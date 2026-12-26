@@ -1,0 +1,15 @@
+# queer kanoon ask worker. not deployed yet.
+# deploy later with: npx wrangler deploy   (after wrangler login)
+name = "queer-kanoon-ask"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# workers ai binding. free plan includes 10,000 neurons/day,
+# then requests fail closed until reset, no surprise bill.
+[ai]
+binding = "AI"
+
+# no kv, no d1, no r2. questions are never stored.
+# observability logs stay off so questions are not logged.
+[observability]
+enabled = false

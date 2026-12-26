@@ -38,3 +38,45 @@ open `index.html` in a browser. it is one self-contained file.
 
 by qinara, www.qinara.org
 supported by godrej queer india fellowship
+
+## ask prototype, embeddings + small llm
+
+live prototype to examine, https://aaravpillai.github.io/queer-kanoon/ask/
+
+no keyword search. meaning embeddings only.
+
+- embeddings, multilingual-e5-small q8 in browser, about 135 mb once, cached
+- optional small llm, Qwen2.5-0.5B-Instruct q4 in browser via WebLLM/WebGPU, about 270 mb once, cached
+- extractive grounded answer if llm not loaded or WebGPU unavailable
+- question never leaves the device in this browser prototype
+- cosine similarity threshold 0.855, below it i don't know yet and llm is not called
+- examine panel shows every card score and best chunk
+- out-of-scope prototypes catch corpus gaps like adoption, divorce, blackmail, visa, startup, tax
+
+comprehensive legal support is the goal, not a replacement for lawyers.
+this is a seed corpus of 10 sourced cards, not comprehensive coverage.
+it answers any queer legal-support question the corpus supports, explains
+options, risks, next steps, documents and human help, and refuses or
+signposts when corpus does not support it or a case needs a lawyer.
+
+### corpus roadmap
+
+constitution, statutes, judgments, government schemes, legal aid
+directories, community-reviewed explainers, english + kannada.
+
+priority next: police/fir/habeas and family violence, marriage/live-in/
+divorce/maintenance, adoption/surrogacy/custody, inheritance across
+religions and joint property/banking/insurance, employment/housing/
+education/healthcare/hiv/mental health, identity documents/deadname/
+privacy/dpdp/blackmail/outing, state-wise legal aid and queer-affirming
+lawyer directory, complaint/notice/affidavit templates with lawyer-review
+warnings. each source chunked, cited, dated, legal reviewed, community
+reviewed in kannada, eval questions added before it goes live.
+
+### eval
+
+36-question set, english/kannada/tricky near misses, same embedding model
+locally: threshold 0.85-0.86 gave 36/36. held-out 22 paraphrases and corpus
+gaps: 19/22 at 0.86 with out-of-scope prototypes, misses were near-boundary
+paraphrases and divorce. threshold 0.855 chosen, safety over recall,
+false answer is worse than i don't know yet. see eval/.

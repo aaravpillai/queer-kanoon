@@ -1,0 +1,10 @@
+# now needed: the worker/ backend brings node and wrangler files.
+# before this, the repo was one html file and a readme, nothing to ignore.
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
