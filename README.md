@@ -3,7 +3,7 @@
 **anonymous, cited, plain-language legal information for queer people in india — english + kannada, no login, no question stored.**
 
 [▶ live prototype](https://aaravpillai.github.io/queer-kanoon/) ·
-[🎮 ask game — embeddings + small llm, in your browser](https://aaravpillai.github.io/queer-kanoon/ask/) ·
+[🔎 ask — one search bar, downloadable brain, in your browser](https://aaravpillai.github.io/queer-kanoon/ask/) ·
 [corpus plan](corpus/README.md) · [eval](eval/README.md)
 
 > **legal assistant, not a lawyer.** not a replacement for lawyers.
@@ -30,8 +30,9 @@ answer is worse than no answer.
   the device in the browser prototype, quick exit always visible
 - **cited, every time** — every claim tied to numbered sources you can open
 - **english + kannada first** — kannada is draft until community review
-- **zero-tech interface** — a dangerous-dave-style game: ask, run to the
-  right door, collect source scrolls, open the answer chest
+- **zero-tech interface** — one huge search bar. download the brain once
+  (embeddings, about 135 mb, optional small llm about 270 mb more), then
+  it works offline on the device. no game, nothing competing with the question
 - **honest limits** — unsettled law stays unsettled, dated, both sides shown
 
 ## live today, seed prototype
@@ -39,8 +40,9 @@ answer is worse than no answer.
 | surface | what it does |
 |---|---|
 | [main prototype](https://aaravpillai.github.io/queer-kanoon/) | 10 sourced plain-language cards, en/kn toggle, quick exit, handheld preview |
-| [ask game](https://aaravpillai.github.io/queer-kanoon/ask/) | embeddings retrieval + optional small llm, fully in browser |
-| [corpus plan](corpus/README.md) | path from 10 cards → 100 trusted sources → ~1 gb curated corpus |
+| [ask](https://aaravpillai.github.io/queer-kanoon/ask/) | single search bar behind a downloadable brain, embeddings retrieval + optional small llm, fully in browser, offline after download |
+| [corpus plan](corpus/README.md) | path from 10 cards → 100 trusted sources → ~1 gb curated corpus, legal + history + culture kept separate |
+| [corpus v0.1](corpus/COLLECTION-LOG.md) | first collected batch, actual size and chunk counts, licence basis per chunk, pack manifest |
 | [worker/](worker/README.md) | cloudflare backend design, not deployed yet |
 
 the 10 seed cards: inheritance, doctor refusal, deadname, decriminalisation,

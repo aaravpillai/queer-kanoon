@@ -1,0 +1,138 @@
+{
+  "actual_v0_1": {
+    "avg_chunk_jsonl_bytes": 2150,
+    "collections": {
+      "culture": {
+        "chunks": 10,
+        "chunks_bytes": 21564,
+        "chunks_gzip_bytes": 3815,
+        "chunks_sha256": "4ca4976176f77949fb4012e46419fff9bf9ee56e6eda08b26d9c49f8067f52d5",
+        "sources": 10,
+        "sources_bytes": 8059
+      },
+      "history": {
+        "chunks": 12,
+        "chunks_bytes": 26363,
+        "chunks_gzip_bytes": 4814,
+        "chunks_sha256": "792224a5cbddbb961c38d91fcede1331be02443c94a9e2cd0c66572622adca2f",
+        "sources": 12,
+        "sources_bytes": 9875
+      },
+      "legal": {
+        "chunks": 33,
+        "chunks_bytes": 70320,
+        "chunks_gzip_bytes": 9937,
+        "chunks_sha256": "174d3c85bd86cb3894008f0fb0eee248dc3e80b0bba4afe5cfc92c34a0f0f666",
+        "sources": 28,
+        "sources_bytes": 21792
+      }
+    },
+    "note": "collection bytes are chunks.jsonl plus sources.json only; readmes, schema, manifest and log excluded",
+    "total_chunks": 55,
+    "total_collection_bytes": 157973,
+    "total_collection_mb_decimal": 0.158,
+    "total_sources": 50
+  },
+  "corpus_version": "0.1.0",
+  "generated_on": "2026-12-26",
+  "licence_note": "government and judgment material with basis recorded per chunk, public-domain translations with edition checks owed, own explainers, and metadata-only permission-needed entries that contribute no copied text. see COLLECTION-LOG.md",
+  "models": {
+    "embeddings": {
+      "estimated_bytes": 135000000,
+      "model": "Xenova/multilingual-e5-small",
+      "note": "estimate supplied in task brief, not a measured download; verify against the actual hosted file before publishing pack sizes",
+      "quantisation": "q8 (onnx)"
+    },
+    "optional_llm": {
+      "estimated_bytes": 270000000,
+      "model": "Qwen2.5-0.5B-Instruct (candidate)",
+      "note": "optional, estimate supplied in task brief, not measured; licence and indian-language quality to be checked before adoption",
+      "quantisation": "q4"
+    }
+  },
+  "offline_pwa_plan": {
+    "danger": "112 and 15100 signposting is in the app shell, never behind a shard download",
+    "privacy": "no login, no stored questions, no analytics identifying a user; downloads are static files, questions stay on device in the offline pack",
+    "service_worker": "precache app shell and this manifest; runtime-cache shards cache-first with versioned cache names (corpus-0.1.0-<shard>)",
+    "storage": "Cache Storage for shards as downloaded; OPFS for decompressed text and int8 vectors where available, IndexedDB fallback for chunk metadata; ask for persistent storage, degrade gracefully if refused",
+    "update": "check manifest version on launch when online; download changed shards in background, verify sha256, swap atomically, keep previous version until the new one verifies; retired/unsettled-law chunks are replaced, never silently edited"
+  },
+  "pack": "queer-kanoon-corpus-pack",
+  "path_to_1gb": {
+    "assumptions": {
+      "avg_chunk_jsonl_bytes_measured_v0_1": 2150,
+      "compressed_text_metadata_bytes_per_chunk_assumed": 860,
+      "int8_vector_plus_overhead_bytes_per_chunk": 416,
+      "models_bytes_embeddings_plus_optional_llm": 405000000,
+      "total_bytes_per_chunk_in_pack": 1276
+    },
+    "honest_route": [
+      "tier 1: 100 trusted sources fully reviewed (source-list.csv), a few thousand chunks, pack stays under the embeddings model size",
+      "tier 2: karnataka depth, state schemes, high court protection orders, directories with consent, tens of thousands of chunks",
+      "tier 3: full statutes with amendment history, judgment sets per topic, gazette and scheme guidelines, more languages, only as fast as legal and community review can actually check them",
+      "size is a consequence of reviewed coverage. padding the pack to hit 1 gb with unreviewed or unlicensed text is explicitly not the plan"
+    ],
+    "maths": "1 GiB = 1073741824 bytes. models at the brief's estimates take about 405 MB, leaving about 668 MB for dataset and vectors, which at about 1276 bytes per chunk is roughly 524092 chunks. dataset alone reaching 1 GiB would need roughly 841490 chunks. v0.1 has 55 chunks, so the honest gap is about four orders of magnitude of reviewed collection, not a compression trick.",
+    "scenarios": {
+      "1000": {
+        "chunks": 1000,
+        "dataset_and_vectors_bytes": 1276000,
+        "pack_with_embeddings_and_llm_bytes": 406276000,
+        "pack_with_embeddings_only_bytes": 136276000
+      },
+      "10000": {
+        "chunks": 10000,
+        "dataset_and_vectors_bytes": 12760000,
+        "pack_with_embeddings_and_llm_bytes": 417760000,
+        "pack_with_embeddings_only_bytes": 147760000
+      },
+      "100000": {
+        "chunks": 100000,
+        "dataset_and_vectors_bytes": 127600000,
+        "pack_with_embeddings_and_llm_bytes": 532600000,
+        "pack_with_embeddings_only_bytes": 262600000
+      },
+      "250000": {
+        "chunks": 250000,
+        "dataset_and_vectors_bytes": 319000000,
+        "pack_with_embeddings_and_llm_bytes": 724000000,
+        "pack_with_embeddings_only_bytes": 454000000
+      },
+      "50000": {
+        "chunks": 50000,
+        "dataset_and_vectors_bytes": 63800000,
+        "pack_with_embeddings_and_llm_bytes": 468800000,
+        "pack_with_embeddings_only_bytes": 198800000
+      },
+      "500000": {
+        "chunks": 500000,
+        "dataset_and_vectors_bytes": 638000000,
+        "pack_with_embeddings_and_llm_bytes": 1043000000,
+        "pack_with_embeddings_only_bytes": 773000000
+      },
+      "55": {
+        "chunks": 55,
+        "dataset_and_vectors_bytes": 70180,
+        "pack_with_embeddings_and_llm_bytes": 405070180,
+        "pack_with_embeddings_only_bytes": 135070180
+      }
+    }
+  },
+  "quantisation_plan": {
+    "embeddings": "multilingual-e5-small, 384 dimensions, q8 onnx weights for the model; chunk vectors stored int8 with one float scale per vector (384 bytes + about 32 bytes scale/id overhead per chunk)",
+    "index": "flat int8 scan is fine to about 100k chunks on device; beyond that shard by collection/topic and scan only loaded shards, or move search to a hosted index and keep the pack for offline reading",
+    "llm": "optional q4 small llm only if eval shows it answers from retrieved chunks without inventing law; retrieval threshold and i-don't-know path stay in front of it",
+    "text": "jsonl shards gzip/brotli compressed in the pack, decompressed per shard on first use"
+  },
+  "shard_plan": {
+    "axes": [
+      "collection (legal/history/culture, legal loads first and alone by default)",
+      "language (en first, kn as reviewed summaries land, then languages aarav chooses)",
+      "legal_area / topic within legal (core-rights, identity-documents, family-safety, police-courts, relationships, children, property-money, work-education, health, digital-privacy, schemes-welfare, human-help)"
+    ],
+    "integrity": "sha256 per shard in the manifest, verified before indexing; a shard that fails verification is discarded, not partially used",
+    "lazy_load": "download legal/en core shard with the app shell; history, culture, kannada and state shards download on demand or on wifi-only user choice; never force a 1 gb download on a shared phone",
+    "naming": "shards/<collection>/<language>/<area>.jsonl.gz plus matching .vec.int8 and a shard entry in this manifest with sha256, chunk count, bytes, corpus_version"
+  },
+  "status": "plan plus honest v0.1 actuals. this is not a 1 gb dataset and must not be described as one."
+}

@@ -32,10 +32,14 @@ test("live pages carry disclaimer, danger, legal aid", () => {
   }
 });
 
-test("ask game has no keyword-search fallback, threshold present", () => {
+test("ask is a single search bar, embeddings, threshold present, no game", () => {
   const html = read("ask/index.html");
   assert.match(html, /0\.855/);
   assert.match(html, /multilingual-e5-small/);
+  assert.equal((html.match(/type="search"/g) || []).length, 1, "one search bar");
+  assert.doesNotMatch(html, /<canvas/i, "no game canvas");
+  assert.match(html, /download brain/i);
+  assert.match(html, /quick exit/i);
 });
 
 test("corpus plan artefacts exist and parse", () => {

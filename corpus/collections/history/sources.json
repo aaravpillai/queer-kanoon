@@ -1,0 +1,200 @@
+{
+  "collection": "history",
+  "corpus_version": "0.1.0",
+  "note": "metadata for every source behind chunks.jsonl; portal urls, deep links unverified unless stated; permission_needed sources contribute no copied text",
+  "retrieved_on": "2026-12-26",
+  "sources": [
+    {
+      "chunk_ids": [
+        "history-ipc-377-1860-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-ipc-377-history",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code (historical text)",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Indian Penal Code section 377, colonial statute history",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-criminal-tribes-1871-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-criminal-tribes",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code (historical text)",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Criminal Tribes Act 1871 and hijra policing history",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-naz-foundation-2009-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-naz-foundation",
+      "licence_basis": "discovery portal only (indian kanoon terms apply, no bulk scrape); verify against official court site before live; chunk text is our own plain explainer",
+      "permission_needed": false,
+      "publisher": "delhi high court via discovery portal, verify on court site",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Naz Foundation v Govt of NCT of Delhi (2009), decriminalisation history",
+      "url": "https://indiankanoon.org/",
+      "url_status": "discovery portal from corpus/source-list.csv, verify on official court site"
+    },
+    {
+      "chunk_ids": [
+        "history-koushal-2013-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-koushal",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Suresh Kumar Koushal v Naz Foundation (2013)",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-nalsa-recognition-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-nalsa-history",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "NALSA judgment (2014), historical recognition narrative",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-decriminalisation-arc-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-navtej-history",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Navtej Singh Johar (2018), apology and timeline history",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-kama-sutra-burton-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-kama-sutra-burton",
+      "licence_basis": "public-domain translation/text (translator died over 60 years ago / pre-1929 publication, india life+60 check still required per edition); short reference only, edition to be verified before any excerpt is added",
+      "permission_needed": false,
+      "publisher": "project gutenberg portal, edition unverified",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Kama Sutra, Burton and Arbuthnot translation (1883), public domain",
+      "url": "https://www.gutenberg.org/",
+      "url_status": "public-domain portal, not in source-list.csv, edition and deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-arthashastra-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-arthashastra",
+      "licence_basis": "public-domain translation/text (translator died over 60 years ago / pre-1929 publication, india life+60 check still required per edition); short reference only, edition to be verified before any excerpt is added",
+      "permission_needed": false,
+      "publisher": "internet archive portal, edition unverified",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Arthashastra, Shamasastry translation (1915), public domain",
+      "url": "https://archive.org/",
+      "url_status": "public-domain portal, not in source-list.csv, edition and deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-manusmriti-contested-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-manusmriti",
+      "licence_basis": "public-domain translation/text (translator died over 60 years ago / pre-1929 publication, india life+60 check still required per edition); short reference only, edition to be verified before any excerpt is added",
+      "permission_needed": false,
+      "publisher": "internet archive portal, edition unverified",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Manusmriti, Buhler translation (1886), public domain, contested",
+      "url": "https://archive.org/",
+      "url_status": "public-domain portal, not in source-list.csv, edition and deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-hijra-community-reports-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-undp-hijra-history",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "undp portal, report and licence unverified",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "UNDP and government reports on hijra and transgender communities, licence to confirm",
+      "url": "https://www.undp.org/",
+      "url_status": "portal not in source-list.csv, report, licence and deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-trans-welfare-schemes-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-smile-history",
+      "licence_basis": "government portal/programme guidance; chunk text is our own plain explainer summarising the route, portal linked not republished, no endorsement implied",
+      "permission_needed": false,
+      "publisher": "ministry of social justice and empowerment",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "SMILE scheme and transgender welfare, ministry history",
+      "url": "https://socialjustice.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "history-pride-india-001"
+      ],
+      "collection": "history",
+      "corpus_version": "0.1.0",
+      "id": "src-pride-history",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "community archives via internet archive portal, unverified",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Pride marches in India, movement history, community archive permission needed",
+      "url": "https://archive.org/",
+      "url_status": "portal not in source-list.csv, archive item and licence unverified"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "collection": "legal",
+  "corpus_version": "0.1.0",
+  "note": "metadata for every source behind chunks.jsonl; portal urls, deep links unverified unless stated; permission_needed sources contribute no copied text",
+  "retrieved_on": "2026-12-26",
+  "sources": [
+    {
+      "chunk_ids": [
+        "legal-const-equality-001",
+        "legal-const-liberty-privacy-001",
+        "legal-const-legal-aid-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-constitution",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Constitution of India, articles 14 15 16 19 21 39A",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-navtej-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-navtej",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Navtej Singh Johar v Union of India (2018)",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-nalsa-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-nalsa-judgment",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "National Legal Services Authority v Union of India (2014)",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-puttaswamy-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-puttaswamy",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Justice K.S. Puttaswamy v Union of India (2017)",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-supriyo-marriage-001",
+        "legal-supriyo-protection-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-supriyo",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Supriyo v Union of India (2023), review dismissed 2025",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-trans-act-discrimination-001",
+        "legal-trans-act-certificate-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-trans-act",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Transgender Persons (Protection of Rights) Act 2019 as amended 2026",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-trans-portal-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-trans-portal",
+      "licence_basis": "government portal/programme guidance; chunk text is our own plain explainer summarising the route, portal linked not republished, no endorsement implied",
+      "permission_needed": false,
+      "publisher": "ministry of social justice and empowerment",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "National Portal for Transgender Persons guidance",
+      "url": "https://transgender.dosje.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-bns-no-377-001",
+        "legal-bns-blackmail-confinement-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-bns",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Bharatiya Nyaya Sanhita 2023, relevant offences",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-bnss-fir-arrest-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-bnss",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Bharatiya Nagarik Suraksha Sanhita 2023, fir arrest bail",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-legal-aid-15100-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-legal-services",
+      "licence_basis": "government portal/programme guidance; chunk text is our own plain explainer summarising the route, portal linked not republished, no endorsement implied",
+      "permission_needed": false,
+      "publisher": "national legal services authority",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Legal Services Authorities Act 1987 and NALSA schemes",
+      "url": "https://nalsa.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-telelaw-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-telelaw",
+      "licence_basis": "government portal/programme guidance; chunk text is our own plain explainer summarising the route, portal linked not republished, no endorsement implied",
+      "permission_needed": false,
+      "publisher": "ministry of law and justice, tele-law",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Tele-Law programme guidance",
+      "url": "https://www.tele-law.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-kslsa-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-kslsa",
+      "licence_basis": "government portal/programme guidance; chunk text is our own plain explainer summarising the route, portal linked not republished, no endorsement implied",
+      "permission_needed": false,
+      "publisher": "karnataka state legal services authority",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Karnataka State Legal Services Authority",
+      "url": "https://karnataka.nalsa.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-special-marriage-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-special-marriage",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Special Marriage Act 1954",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-hindu-succession-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-hindu-succession",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Hindu Succession Act 1956",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-will-making-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-indian-succession",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Indian Succession Act 1925, wills",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-dpdp-erasure-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-dpdp",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "e-gazette, government of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Digital Personal Data Protection Act 2023 and commencement notifications",
+      "url": "https://egazette.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-hiv-act-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-hiv-act",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "HIV and AIDS (Prevention and Control) Act 2017",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-mental-healthcare-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-mental-healthcare",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Mental Healthcare Act 2017",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-conversion-sushma-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-sushma",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "madras high court",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "S Sushma v Commissioner of Police, Madras High Court (2021)",
+      "url": "https://www.mhc.tn.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, marked unverified there"
+    },
+    {
+      "chunk_ids": [
+        "legal-conversion-nmc-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-nmc",
+      "licence_basis": "government portal/programme guidance; chunk text is our own plain explainer summarising the route, portal linked not republished, no endorsement implied",
+      "permission_needed": false,
+      "publisher": "national medical commission",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "National Medical Commission conversion therapy misconduct note",
+      "url": "https://www.nmc.org.in/",
+      "url_status": "portal from corpus/source-list.csv, marked unverified there"
+    },
+    {
+      "chunk_ids": [
+        "legal-dv-act-scope-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-dv-act",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Protection of Women from Domestic Violence Act 2005",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-posh-scope-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-posh",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Sexual Harassment of Women at Workplace (POSH) Act 2013",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-adoption-gap-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-cara",
+      "licence_basis": "government portal/programme guidance; chunk text is our own plain explainer summarising the route, portal linked not republished, no endorsement implied",
+      "permission_needed": false,
+      "publisher": "central adoption resource authority",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Juvenile Justice Act 2015 adoption provisions and CARA regulations",
+      "url": "https://cara.wcd.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-surrogacy-art-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-surrogacy-art",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Surrogacy (Regulation) Act 2021 and ART Act 2021",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-cybercrime-reporting-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-cybercrime",
+      "licence_basis": "government portal/programme guidance; chunk text is our own plain explainer summarising the route, portal linked not republished, no endorsement implied",
+      "permission_needed": false,
+      "publisher": "ministry of home affairs, cybercrime portal",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "National Cyber Crime Reporting Portal guidance",
+      "url": "https://cybercrime.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, marked unverified there"
+    },
+    {
+      "chunk_ids": [
+        "legal-it-act-platform-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-it-act",
+      "licence_basis": "government of india act/statute text via official portal; copyright act 1957 s52(1)(q) basis recorded in corpus plan, attribution kept, no endorsement implied; chunk text is our own plain explainer, not bulk copied statute text",
+      "permission_needed": false,
+      "publisher": "legislative department, india code",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Information Technology Act, intermediary and privacy rules",
+      "url": "https://www.indiacode.nic.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-adult-choice-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-adult-choice",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Shafin Jahan and Shakti Vahini line, adult choice and family threats",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "legal-joseph-shine-001"
+      ],
+      "collection": "legal",
+      "corpus_version": "0.1.0",
+      "id": "src-joseph-shine",
+      "licence_basis": "court judgment via official court portal; reproduction basis for judgments recorded in corpus plan (copyright act s52(1)(q)), attribution and case name/date kept, masking check required before live; chunk text is our own plain explainer, not bulk copied judgment text",
+      "permission_needed": false,
+      "publisher": "supreme court of india",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Joseph Shine v Union of India (2018), adultery decriminalisation",
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    }
+  ]
+}

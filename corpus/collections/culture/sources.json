@@ -1,0 +1,168 @@
+{
+  "collection": "culture",
+  "corpus_version": "0.1.0",
+  "note": "metadata for every source behind chunks.jsonl; portal urls, deep links unverified unless stated; permission_needed sources contribute no copied text",
+  "retrieved_on": "2026-12-26",
+  "sources": [
+    {
+      "chunk_ids": [
+        "culture-kama-sutra-desire-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-kama-culture",
+      "licence_basis": "public-domain translation/text (translator died over 60 years ago / pre-1929 publication, india life+60 check still required per edition); short reference only, edition to be verified before any excerpt is added",
+      "permission_needed": false,
+      "publisher": "project gutenberg portal, edition unverified",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Kama Sutra as literature of desire, public-domain translation",
+      "url": "https://www.gutenberg.org/",
+      "url_status": "public-domain portal, not in source-list.csv, edition and deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-hijra-badhai-gharana-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-hijra-culture",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "ministry of social justice and empowerment portal, community source to collect",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Hijra blessing, badhai and gharana culture, community permission needed",
+      "url": "https://socialjustice.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-lavani-tamasha-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-lavani",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "internet archive portal, scholarship and licence unverified",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Lavani and tamasha performance traditions, open-access scholarship to collect",
+      "url": "https://archive.org/",
+      "url_status": "portal not in source-list.csv, item and licence unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-bharatanatyam-gender-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-bharatanatyam",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "qinara, own community collection to build",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Bharatanatyam, gender and embodiment, community voices to collect",
+      "url": "https://www.qinara.org/",
+      "url_status": "own site from corpus/source-list.csv, path unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-queer-literature-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-queer-literature",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "qinara, own reading list to build with publishers",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Contemporary queer Indian literature, metadata only",
+      "url": "https://www.qinara.org/",
+      "url_status": "own site from corpus/source-list.csv, path unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-queer-cinema-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-queer-cinema",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "qinara, own film list to build",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Queer Indian cinema, metadata only",
+      "url": "https://www.qinara.org/",
+      "url_status": "own site from corpus/source-list.csv, path unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-pride-culture-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-pride-culture",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "qinara, own community collection to build",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Pride as culture, consent and safety",
+      "url": "https://www.qinara.org/",
+      "url_status": "own site from corpus/source-list.csv, path unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-chosen-family-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-chosen-family",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "qinara, own community collection to build",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Chosen family and queer kinship, community voices to collect",
+      "url": "https://www.qinara.org/",
+      "url_status": "own site from corpus/source-list.csv, path unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-queer-words-glossary-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-queer-words",
+      "licence_basis": "own-explainer: original plain-language text written for queer kanoon from the cited primary source; project licence for own text still to be decided by aarav",
+      "permission_needed": false,
+      "publisher": "karnataka state legal services authority portal, glossary is own work to draft",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Words for queer identities in Indian languages, glossary to build",
+      "url": "https://karnataka.nalsa.gov.in/",
+      "url_status": "portal from corpus/source-list.csv, deep link unverified"
+    },
+    {
+      "chunk_ids": [
+        "culture-festivals-ritual-001"
+      ],
+      "collection": "culture",
+      "corpus_version": "0.1.0",
+      "id": "src-festivals",
+      "licence_basis": "metadata-only, permission needed: no third-party text copied; chunk is our own placeholder explainer naming what to collect and from whom, quarantined from live answers until permission/licence is recorded",
+      "permission_needed": true,
+      "publisher": "qinara, own community collection to build",
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "title": "Festivals, ritual and queer inclusion, community permission needed",
+      "url": "https://www.qinara.org/",
+      "url_status": "own site from corpus/source-list.csv, path unverified"
+    }
+  ]
+}

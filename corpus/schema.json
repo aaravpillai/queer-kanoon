@@ -1,1 +1,349 @@
-{"$schema":"https://json-schema.org/draft/2020-12/schema","description":"one reviewed, cited chunk. no metadata, no index. example at the bottom under examples.","examples":[{"attribution":"supreme court of india, legislative department","authority_level":2,"change_note":"schema example, not a live chunk","community_reviewed_on":null,"community_reviewer":null,"corpus_version":"0.1.0","danger_relevant":false,"effective_from":null,"effective_to":null,"escalation_note":"ask legal aid 15100 or a trusted community organisation before applying","game_door":"documents","id":"trans-id-unsettled-001","jurisdiction":"india","language":"en","legal_area":"identity-documents","legal_reviewed_on":null,"legal_reviewer":null,"licence_basis":"judgment and act text, attribution kept, masking check required","plain_summary_en":"this is unsettled law right now. check current status and ask legal aid 15100 before applying anywhere.","plain_summary_kn":null,"retrieved_on":"2026-12-26","review_status":"draft","secondary_areas":["core-rights"],"source":"supreme court of india and india code, to be confirmed at collection","source_date":null,"source_type":"judgment","superseded_by":null,"supersedes":null,"text":"example chunk only, not legal text. self-identification was recognised in nalsa v union of india (2014), removed by the transgender persons amendment act 2026, and is currently under supreme court challenge. dates and section text to be filled from primary sources at collection.","title_en":"can i get id that matches my gender?","title_kn":null,"topics":["trans id","self-identification","unsettled"],"translation_status":"draft","unsettled_law":true,"url":"https://www.sci.gov.in/","version":1}],"properties":{"attribution":{"type":"string"},"authority_level":{"description":"1 constitution and bare acts, 5 community explainer. higher authority in trust order is lower number, conflicts shown not hidden","maximum":5,"minimum":1,"type":"integer"},"change_note":{"type":["string","null"]},"community_reviewed_on":{"format":"date","type":["string","null"]},"community_reviewer":{"type":["string","null"]},"corpus_version":{"examples":["0.1.0"],"type":"string"},"danger_relevant":{"type":"boolean"},"effective_from":{"format":"date","type":["string","null"]},"effective_to":{"format":"date","type":["string","null"]},"escalation_note":{"type":["string","null"]},"game_door":{"examples":["home-family","hospital","police","work-house","documents","chosen-family","locked-door"],"type":"string"},"id":{"pattern":"^[a-z0-9][a-z0-9-]{2,80}$","type":"string"},"jurisdiction":{"examples":["india","karnataka","karnataka/bengaluru-urban"],"type":"string"},"language":{"enum":["en","kn","hi","other"]},"legal_area":{"enum":["core-rights","identity-documents","family-safety","police-courts","relationships","children","property-money","work-education","health","digital-privacy","schemes-welfare","human-help","templates"]},"legal_reviewed_on":{"format":"date","type":["string","null"]},"legal_reviewer":{"type":["string","null"]},"licence_basis":{"description":"e.g. govt act text, copyright act s52(1)(q), attribution kept. unclear basis means quarantine","type":"string"},"plain_summary_en":{"type":"string"},"plain_summary_kn":{"type":["string","null"]},"retrieved_on":{"format":"date","type":"string"},"review_status":{"enum":["draft","legal-reviewed","community-reviewed","live","quarantined","retired"]},"secondary_areas":{"items":{"type":"string"},"type":"array"},"source":{"description":"publisher, e.g. legislative department, supreme court of india","type":"string"},"source_date":{"format":"date","type":["string","null"]},"source_type":{"enum":["constitution","statute","rules","gazette","judgment","ministry-guidance","regulator","legal-services","scheme-guideline","directory","community-explainer","own-explainer","template","case-tracker","news-flag"]},"superseded_by":{"type":["string","null"]},"supersedes":{"type":["string","null"]},"text":{"description":"chunk text with citation kept inside, act and section or case name and date","type":"string"},"title_en":{"type":"string"},"title_kn":{"type":["string","null"]},"topics":{"items":{"type":"string"},"type":"array"},"translation_status":{"enum":["not-started","draft","community-reviewed","live"]},"unsettled_law":{"description":"true forces answer to present earlier position, current challenge, dates, lawyer signpost","type":"boolean"},"url":{"format":"uri","type":"string"},"version":{"minimum":1,"type":"integer"}},"required":["id","title_en","text","plain_summary_en","source","url","retrieved_on","jurisdiction","language","legal_area","authority_level","licence_basis","review_status","corpus_version"],"title":"queer kanoon corpus chunk","type":"object"}
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "one reviewed, cited chunk in one of three collections (legal, history, culture). no metadata, no index. only collection=legal may ground a legal claim. example at the bottom under examples.",
+  "examples": [
+    {
+      "attribution": "supreme court of india, legislative department",
+      "authority_level": 2,
+      "change_note": "schema example, not a live chunk",
+      "collection": "legal",
+      "community_reviewed_on": null,
+      "community_reviewer": null,
+      "corpus_version": "0.1.0",
+      "danger_relevant": false,
+      "effective_from": null,
+      "effective_to": null,
+      "escalation_note": "ask legal aid 15100 or a trusted community organisation before applying",
+      "game_door": "documents",
+      "id": "trans-id-unsettled-001",
+      "jurisdiction": "india",
+      "language": "en",
+      "legal_area": "identity-documents",
+      "legal_reviewed_on": null,
+      "legal_reviewer": null,
+      "licence_basis": "judgment and act text, attribution kept, masking check required",
+      "permission_needed": false,
+      "plain_summary_en": "this is unsettled law right now. check current status and ask legal aid 15100 before applying anywhere.",
+      "plain_summary_kn": null,
+      "retrieved_on": "2026-12-26",
+      "review_status": "draft",
+      "secondary_areas": [
+        "core-rights"
+      ],
+      "source": "supreme court of india and india code, to be confirmed at collection",
+      "source_date": null,
+      "source_id": "src-example",
+      "source_type": "judgment",
+      "superseded_by": null,
+      "supersedes": null,
+      "text": "example chunk only, not legal text. self-identification was recognised in nalsa v union of india (2014), removed by the transgender persons amendment act 2026, and is currently under supreme court challenge. dates and section text to be filled from primary sources at collection.",
+      "text_basis": "own-explainer",
+      "title": "can i get id that matches my gender?",
+      "title_en": "can i get id that matches my gender?",
+      "title_kn": null,
+      "topics": [
+        "trans id",
+        "self-identification",
+        "unsettled"
+      ],
+      "translation_status": "draft",
+      "unsettled_law": true,
+      "url": "https://www.sci.gov.in/",
+      "url_status": "portal verified, deep link unverified",
+      "version": 1
+    }
+  ],
+  "properties": {
+    "attribution": {
+      "type": "string"
+    },
+    "authority_level": {
+      "description": "1 constitution and bare acts, 5 community explainer. higher authority in trust order is lower number, conflicts shown not hidden",
+      "maximum": 5,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "change_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "collection": {
+      "description": "separate collections so history/culture never masquerade as law; only legal may ground a legal claim",
+      "enum": [
+        "legal",
+        "history",
+        "culture"
+      ]
+    },
+    "community_reviewed_on": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "community_reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "corpus_version": {
+      "examples": [
+        "0.1.0"
+      ],
+      "type": "string"
+    },
+    "danger_relevant": {
+      "type": "boolean"
+    },
+    "effective_from": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "effective_to": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "escalation_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "game_door": {
+      "examples": [
+        "home-family",
+        "hospital",
+        "police",
+        "work-house",
+        "documents",
+        "chosen-family",
+        "locked-door"
+      ],
+      "type": "string"
+    },
+    "id": {
+      "pattern": "^[a-z0-9][a-z0-9-]{2,80}$",
+      "type": "string"
+    },
+    "jurisdiction": {
+      "examples": [
+        "india",
+        "karnataka",
+        "karnataka/bengaluru-urban"
+      ],
+      "type": "string"
+    },
+    "language": {
+      "enum": [
+        "en",
+        "kn",
+        "hi",
+        "other"
+      ]
+    },
+    "legal_area": {
+      "enum": [
+        "core-rights",
+        "identity-documents",
+        "family-safety",
+        "police-courts",
+        "relationships",
+        "children",
+        "property-money",
+        "work-education",
+        "health",
+        "digital-privacy",
+        "schemes-welfare",
+        "human-help",
+        "templates",
+        "history",
+        "culture"
+      ]
+    },
+    "legal_reviewed_on": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "legal_reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "licence_basis": {
+      "description": "e.g. govt act text, copyright act s52(1)(q), attribution kept. unclear basis means quarantine",
+      "type": "string"
+    },
+    "permission_needed": {
+      "description": "true means licence/permission not yet recorded; chunk must not go live",
+      "type": "boolean"
+    },
+    "plain_summary_en": {
+      "type": "string"
+    },
+    "plain_summary_kn": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieved_on": {
+      "format": "date",
+      "type": "string"
+    },
+    "review_status": {
+      "enum": [
+        "draft",
+        "legal-reviewed",
+        "community-reviewed",
+        "live",
+        "quarantined",
+        "retired"
+      ]
+    },
+    "secondary_areas": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "source": {
+      "description": "publisher, e.g. legislative department, supreme court of india",
+      "type": "string"
+    },
+    "source_date": {
+      "format": "date",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_id": {
+      "description": "id of the entry in the collection sources.json",
+      "type": "string"
+    },
+    "source_type": {
+      "enum": [
+        "constitution",
+        "statute",
+        "rules",
+        "gazette",
+        "judgment",
+        "ministry-guidance",
+        "regulator",
+        "legal-services",
+        "scheme-guideline",
+        "directory",
+        "community-explainer",
+        "own-explainer",
+        "template",
+        "case-tracker",
+        "news-flag",
+        "public-domain-text",
+        "archive",
+        "open-access-scholarship",
+        "government-report",
+        "international-report"
+      ]
+    },
+    "superseded_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text": {
+      "description": "chunk text with citation kept inside, act and section or case name and date",
+      "type": "string"
+    },
+    "text_basis": {
+      "description": "metadata-only chunks carry no copied third-party text and are quarantined from live answers",
+      "enum": [
+        "own-explainer",
+        "short-excerpt",
+        "metadata-only"
+      ]
+    },
+    "title": {
+      "description": "plain title, mirrors title_en in v0.1",
+      "type": "string"
+    },
+    "title_en": {
+      "type": "string"
+    },
+    "title_kn": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "topics": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "translation_status": {
+      "enum": [
+        "not-started",
+        "draft",
+        "community-reviewed",
+        "live"
+      ]
+    },
+    "unsettled_law": {
+      "description": "true forces answer to present earlier position, current challenge, dates, lawyer signpost",
+      "type": "boolean"
+    },
+    "url": {
+      "format": "uri",
+      "type": "string"
+    },
+    "url_status": {
+      "description": "portal vs deep link, verified or unverified; never invent deep links",
+      "type": "string"
+    },
+    "version": {
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "id",
+    "title_en",
+    "text",
+    "plain_summary_en",
+    "source",
+    "url",
+    "retrieved_on",
+    "jurisdiction",
+    "language",
+    "legal_area",
+    "authority_level",
+    "licence_basis",
+    "review_status",
+    "corpus_version",
+    "collection"
+  ],
+  "title": "queer kanoon corpus chunk",
+  "type": "object"
+}
