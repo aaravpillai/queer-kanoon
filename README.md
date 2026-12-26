@@ -94,3 +94,11 @@ about 1 gb curated text, legal and community review before live.
 - [corpus/schema.json](corpus/schema.json), chunk metadata schema
 - [corpus/eval-plan.md](corpus/eval-plan.md), gold, unknown, danger,
   citation and kannada eval gates
+
+## status
+
+paused for a break, 26 dec 2026. live prototypes stay up:
+[main](https://aaravpillai.github.io/queer-kanoon/) and
+[ask game](https://aaravpillai.github.io/queer-kanoon/ask/).
+first decision on resume: legal reviewer for the corpus.
+see [issue #1](https://github.com/aaravpillai/queer-kanoon/issues/1).
