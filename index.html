@@ -588,7 +588,7 @@ var UI = {
     notLawyer:"<strong>i am a legal assistant, not a lawyer.</strong> i can explain how the law generally works. i cannot give advice on your case, and i cannot go to court for you. this prototype is for demonstration and community testing, not legal advice.",
     trust:["anonymous","no login","nothing you type is saved or sent","english + ಕನ್ನಡ"],
     searchTitle:"ask a question",
-    searchHint:"search only looks through my 10 curated cards below. if i do not have a card for it, i will say so instead of guessing.",
+    searchHint:"search only looks through my 10 curated cards below. one clear topic word or phrase works best. if i do not have a card for it, i will say so instead of guessing.",
     placeholder:"try: doctor refused treatment, deadname, inheritance…",
     searchBtn:"search", topicsTitle:"start with a topic",
     topicsHint:"10 cards · each one fits on a small screen too",
@@ -600,7 +600,7 @@ var UI = {
     showingAll:"showing all 10 cards.",
     unknownTitle:"i don't know yet.",
     unknownBody:"i do not have a checked card for that question, so i will not guess. this prototype only answers what i have sourced. for your own situation, please talk to a human — free legal aid is on 15100, and emergencies are 112.",
-    unknownHint:"try a topic below, or one of these words: doctor, deadname, inheritance, marriage, police, job, rent, will.",
+    unknownHint:"try a topic below, or one of these words: doctor, deadname, inheritance, marriage, police, job, rent, nominee.",
     handheldTitle:"same cards, in your hand",
     handheldText:"i am also building a small handheld version for the february presentation — physical buttons, a tiny screen, no internet needed. it will read from this exact card format, so the words only get written once. preview the card you opened:",
     helpTitle:"talk to a human",
@@ -623,7 +623,7 @@ var UI = {
     notLawyer:"<strong>ನಾನು ಕಾನೂನು ಸಹಾಯಕ, ವಕೀಲನಲ್ಲ.</strong> ಕಾನೂನು ಸಾಮಾನ್ಯವಾಗಿ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ವಿವರಿಸಬಲ್ಲೆ. ನಿಮ್ಮ ಪ್ರಕರಣಕ್ಕೆ ಸಲಹೆ ಕೊಡಲಾರೆ, ನ್ಯಾಯಾಲಯಕ್ಕೆ ಹೋಗಲಾರೆ. ಇದು ಪ್ರದರ್ಶನ ಮತ್ತು ಸಮುದಾಯ ಪರೀಕ್ಷೆಗಾಗಿ, ಕಾನೂನು ಸಲಹೆಯಲ್ಲ.",
     trust:["ಅನಾಮಧೇಯ","ಲಾಗಿನ್ ಇಲ್ಲ","ನೀವು ಬರೆದದ್ದು ಉಳಿಯುವುದಿಲ್ಲ, ಕಳುಹಿಸುವುದಿಲ್ಲ","english + ಕನ್ನಡ"],
     searchTitle:"ಪ್ರಶ್ನೆ ಕೇಳಿ",
-    searchHint:"ಹುಡುಕಾಟ ನನ್ನ 10 ಕಾರ್ಡ್‌ಗಳನ್ನು ಮಾತ್ರ ನೋಡುತ್ತದೆ. ಕಾರ್ಡ್ ಇಲ್ಲದಿದ್ದರೆ, ಊಹಿಸದೆ ಹಾಗೇ ಹೇಳುತ್ತೇನೆ.",
+    searchHint:"ಹುಡುಕಾಟ ನನ್ನ 10 ಕಾರ್ಡ್‌ಗಳನ್ನು ಮಾತ್ರ ನೋಡುತ್ತದೆ. ಒಂದು ಸ್ಪಷ್ಟ ವಿಷಯ ಪದ ಅಥವಾ ವಾಕ್ಯಾಂಶ ಚೆನ್ನಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಕಾರ್ಡ್ ಇಲ್ಲದಿದ್ದರೆ, ಊಹಿಸದೆ ಹಾಗೇ ಹೇಳುತ್ತೇನೆ.",
     placeholder:"ಉದಾಹರಣೆ: doctor, deadname, ಆಸ್ತಿ, ಮದುವೆ…",
     searchBtn:"ಹುಡುಕಿ", topicsTitle:"ವಿಷಯದಿಂದ ಆರಂಭಿಸಿ",
     topicsHint:"10 ಕಾರ್ಡ್‌ಗಳು · ಪ್ರತಿಯೊಂದು ಚಿಕ್ಕ ಪರದೆಗೂ ಹೊಂದುತ್ತದೆ",
@@ -635,7 +635,7 @@ var UI = {
     showingAll:"ಎಲ್ಲಾ 10 ಕಾರ್ಡ್‌ಗಳನ್ನು ತೋರಿಸುತ್ತಿದ್ದೇನೆ.",
     unknownTitle:"ನನಗೆ ಇನ್ನೂ ತಿಳಿದಿಲ್ಲ.",
     unknownBody:"ಆ ಪ್ರಶ್ನೆಗೆ ಪರಿಶೀಲಿಸಿದ ಕಾರ್ಡ್ ನನ್ನಲ್ಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಊಹಿಸುವುದಿಲ್ಲ. ನಿಮ್ಮ ಪರಿಸ್ಥಿತಿಗಾಗಿ ಮನುಷ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಿ — ಉಚಿತ ಕಾನೂನು ನೆರವು 15100, ತುರ್ತು 112.",
-    unknownHint:"ಕೆಳಗಿನ ವಿಷಯವನ್ನು ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಈ ಪದಗಳು: doctor, deadname, ಆಸ್ತಿ, ಮದುವೆ, ಪೊಲೀಸ್, ಕೆಲಸ, ಮನೆ, ಉಯಿಲು.",
+    unknownHint:"ಕೆಳಗಿನ ವಿಷಯವನ್ನು ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಈ ಪದಗಳು: doctor, deadname, ಆಸ್ತಿ, ಮದುವೆ, ಪೊಲೀಸ್, ಕೆಲಸ, ಬಾಡಿಗೆ, ಉಯಿಲು.",
     handheldTitle:"ಅದೇ ಕಾರ್ಡ್‌ಗಳು, ನಿಮ್ಮ ಕೈಯಲ್ಲಿ",
     handheldText:"ಫೆಬ್ರವರಿ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ ಚಿಕ್ಕ ಕೈಯಲ್ಲಿ ಹಿಡಿಯುವ ಆವೃತ್ತಿಯನ್ನೂ ಕಟ್ಟುತ್ತಿದ್ದೇನೆ — ಗುಂಡಿಗಳು, ಚಿಕ್ಕ ಪರದೆ, ಇಂಟರ್ನೆಟ್ ಬೇಡ. ಅದು ಇದೇ ಕಾರ್ಡ್ ರೂಪವನ್ನು ಓದುತ್ತದೆ. ನೀವು ತೆರೆದ ಕಾರ್ಡ್‌ನ ಪೂರ್ವವೀಕ್ಷಣೆ:",
     helpTitle:"ಮನುಷ್ಯರೊಂದಿಗೆ ಮಾತನಾಡಿ",
@@ -655,6 +655,7 @@ var UI = {
 var lang = "en";
 var currentId = CARDS[0].id;
 var visibleIds = CARDS.map(function(c){return c.id;});
+var noMatch = false;
 
 function $(id){return document.getElementById(id);}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
@@ -748,7 +749,7 @@ function cardPlainText(c){
 
 function renderDetail(){
   var u = UI[lang], c = cardById(currentId), t = c[lang], idx = cardIndex(currentId);
-  $("detail").hidden = false;
+  $("detail").hidden = noMatch;
   $("detailBar").textContent = "answer_card_" + (idx+1) + ".txt — " + c.id;
   var html = "";
   html += '<span class="cat '+c.catClass+'" style="font-family:\'Space Mono\',monospace;font-size:.74rem;font-weight:700;border:2px solid var(--line);border-radius:999px;padding:2px 10px">'+esc(c.cat)+'</span>';
@@ -809,38 +810,135 @@ function renderDevice(){
 }
 
 function openCard(id, scroll){
+  noMatch = false;
   currentId = id;
   renderGrid();
   renderDetail();
   if(scroll) $("detail").scrollIntoView({behavior:"smooth", block:"start"});
 }
 
+/* search logic start — honest keyword search, no guessing.
+   a card only shows if the question has a clear phrase for it, one strong
+   topic word, or at least two supporting context words. generic words
+   (queer, india, startup…) never count on their own, and matching is by
+   whole word, so successor does not brush against succession. successor /
+   succession are only weak context for inheritance: they need death,
+   property or family words beside them before that card can show. */
+var SEARCH_ORDER = ["inheritance","doctor","deadname","not-a-crime","marriage",
+  "trans-id","family-police","work-housing","conversion","will-nominee"];
+var SEARCH_IGNORED = {};
+("the a an and or of to for my i me is are can do does what how who when where " +
+ "why if in on at being be am was were would should could please help queer " +
+ "lgbt lgbtq gay lesbian bisexual india indian startup startups company " +
+ "business picking pick choose choosing chosen person people folks rights law legal"
+).split(" ").forEach(function(w){ SEARCH_IGNORED[w] = true; });
+var SEARCH_PROFILES = {
+  "inheritance":{
+    phrases:["who inherits","no spouse","without a will","after death","when i die",
+      "father died","mother died","parent died","succession law","hindu succession"],
+    strong:["inheritance","inherit","inherits","inherited","heir","heirs","ಆಸ್ತಿ"],
+    weak:["spouse","children","property","parents","father","mother","family",
+      "death","died","die","dead","assets","successor","succession","ಸಂಗಾತಿ"]},
+  "doctor":{
+    phrases:["doctor refused","refused treatment","denied treatment",
+      "hospital refused","refuse to treat","refused to treat"],
+    strong:["doctor","hospital","healthcare","ವೈದ್ಯರು","ಆಸ್ಪತ್ರೆ"],
+    weak:["treatment","refused","refuse","denied","clinic","medical","ಚಿಕಿತ್ಸೆ"]},
+  "deadname":{
+    phrases:["old name","erase my name","remove my name","right to be forgotten",
+      "name from the internet","erase my deadname"],
+    strong:["deadname"],
+    weak:["erase","remove","delete","internet","online","google","name","privacy",
+      "ಹೆಸರು","ಹೆಸರನ್ನು","ಇಂಟರ್ನೆಟ್"]},
+  "not-a-crime":{
+    phrases:["is being queer a crime","section 377","is it illegal",
+      "consensual sex","being queer illegal"],
+    strong:["crime","criminal","illegal","377","ಅಪರಾಧ"],
+    weak:["police","arrest","arrested","jail","consensual","sex","adults"]},
+  "marriage":{
+    phrases:["marry my partner","same sex marriage","civil union","live together",
+      "living together","marry my"],
+    strong:["marriage","marry","married","wedding","ಮದುವೆ","ಮದುವೆಯಾಗಬಹುದೇ"],
+    weak:["partner","couple","spouse","husband","wife","relationship","together","ಸಂಗಾತಿ"]},
+  "trans-id":{
+    phrases:["gender identity","trans id","id card","identity card","name change",
+      "change my name","change gender","self identification","transgender certificate",
+      "gender certificate"],
+    strong:["nalsa","aadhaar"],
+    weak:["trans","transgender","gender","identity","id","documents","document",
+      "certificate","name","passport","ಟ್ರಾನ್ಸ್","ಗುರುತು","ಗುರುತಿನ"]},
+  "family-police":{
+    phrases:["family threatening","family threats","forced marriage","locked at home",
+      "police protection","parents threatening","family is threatening",
+      "ಕುಟುಂಬ ಬೆದರಿಕೆ"],
+    strong:["police","habeas","ಪೊಲೀಸ್","ಬೆದರಿಕೆ"],
+    weak:["family","parents","mother","father","threat","threatening","threatened",
+      "threats","forced","locked","home","couple","protection","harassment","ಕುಟುಂಬ"]},
+  "work-housing":{
+    phrases:["fired for","refused a house","rent a house","landlord refused",
+      "job discrimination","fired from"],
+    strong:["fired","job","rent","landlord","workplace","employer","housing",
+      "ಕೆಲಸ","ಬಾಡಿಗೆ"],
+    weak:["work","office","house","home","discrimination","discriminated","refused",
+      "boss","salary","ಮನೆ"]},
+  "conversion":{
+    phrases:["conversion therapy","cure my sexuality","cure me","change my sexuality",
+      "make me straight","cure my gender"],
+    strong:["conversion","psychiatrist","counsellor","counselor","cure"],
+    weak:["therapy","sexuality","straight","cisgender","forced","treatment"]},
+  "will-nominee":{
+    phrases:["make a will","write a will","my will","nominee protect","bank nominee",
+      "chosen family"],
+    strong:["nominee","nominees","nomination","ನಾಮಿನಿ","ಉಯಿಲು"],
+    weak:["will","bank","insurance","partner","assets","money","account","accounts","ಸಂಗಾತಿ"]}
+};
+function normalizeQuery(q){
+  return String(q).toLowerCase()
+    .replace(/[^\p{L}\p{M}\p{N}\s]+/gu, " ")
+    .replace(/\s+/g, " ").trim();
+}
+function searchCards(query){
+  var norm = normalizeQuery(query);
+  if(!norm) return SEARCH_ORDER.slice();
+  var padded = " " + norm + " ";
+  var tokens = {};
+  norm.split(" ").forEach(function(w){
+    if(w && !SEARCH_IGNORED[w]) tokens[w] = true;
+  });
+  var results = [];
+  SEARCH_ORDER.forEach(function(id, order){
+    var p = SEARCH_PROFILES[id], phrases = 0, strong = 0, weak = 0;
+    p.phrases.forEach(function(ph){ if(padded.indexOf(" " + ph + " ") !== -1) phrases++; });
+    p.strong.forEach(function(w){ if(tokens[w]) strong++; });
+    p.weak.forEach(function(w){ if(tokens[w]) weak++; });
+    if(phrases > 0 || strong > 0 || weak >= 2){
+      results.push({id:id, order:order, score:phrases*10 + strong*5 + weak*2});
+    }
+  });
+  results.sort(function(a,b){ return b.score - a.score || a.order - b.order; });
+  return results.slice(0, 3).map(function(r){ return r.id; });
+}
+/* search logic end */
+
 function runSearch(){
-  var q = $("searchInput").value.trim().toLowerCase();
+  var q = $("searchInput").value.trim();
   var u = UI[lang];
   if(!q){
+    noMatch = false;
     visibleIds = CARDS.map(function(c){return c.id;});
     $("searchStatus").textContent = u.showingAll;
-    renderGrid(); return;
+    renderGrid(); renderDetail(); return;
   }
-  var words = q.split(/\s+/).filter(function(w){return w.length > 2;});
-  var scored = CARDS.map(function(c){
-    var hay = (c.keywords + " " + c.en.title + " " + c.kn.title + " " +
-      c.en.short + " " + c.kn.short + " " + c.cat).toLowerCase();
-    var score = 0;
-    words.forEach(function(w){ if(hay.indexOf(w) !== -1) score++; });
-    if(hay.indexOf(q) !== -1) score += 3;
-    return {id:c.id, score:score};
-  }).filter(function(r){return r.score > 0;})
-    .sort(function(a,b){return b.score - a.score;});
-  visibleIds = scored.map(function(r){return r.id;});
+  visibleIds = searchCards(q);
   if(visibleIds.length){
+    noMatch = false;
     $("searchStatus").textContent = u.found(visibleIds.length);
     currentId = visibleIds[0];
     renderGrid(); renderDetail();
   } else {
+    noMatch = true;
     $("searchStatus").textContent = u.unknownTitle;
-    renderGrid();
+    renderGrid(); renderDetail();
   }
   $("grid").scrollIntoView({behavior:"smooth", block:"start"});
 }
@@ -848,9 +946,10 @@ function runSearch(){
 $("searchForm").addEventListener("submit", function(e){ e.preventDefault(); runSearch(); });
 $("searchInput").addEventListener("input", function(){
   if(!this.value.trim()){
+    noMatch = false;
     visibleIds = CARDS.map(function(c){return c.id;});
     $("searchStatus").textContent = "";
-    renderGrid();
+    renderGrid(); renderDetail();
   }
 });
 $("langEn").addEventListener("click", function(){ lang="en"; applyUI(); renderGrid(); renderDetail(); });
